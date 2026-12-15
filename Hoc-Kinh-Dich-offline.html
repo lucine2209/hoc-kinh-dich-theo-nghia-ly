@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Học Kinh Dịch theo Nghĩa lý</title>
+<meta name="claude:search" content="Lộ trình tự học Kinh Dịch cho người mới theo trường phái triết học Nghĩa lý, từ âm dương, bát quái, cấu trúc quẻ đến 64 quẻ và các bài ôn tập. Người học đánh dấu bài đã xong, gắn cờ cần ôn, viết ghi chú và xem tiến độ. Trang có vòng bát quái Tiên thiên, bản đồ 64 quẻ và bảng phân tích Trung, Chánh, Ứng tự động. Giống một khóa học trực tuyến có sổ theo dõi.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#161616,#ececea);--mut:light-dark(#5d5d5a,#a5a5a0);--pan:light-dark(#f3f2ef,#1d1d1c);--line:light-dark(#dedcd6,#333331);--red:light-dark(#c22a22,#ff6a5c);--redbg:light-dark(#fbe9e7,#3a1a17);--up:light-dark(#161616,#ececea);--lo:light-dark(#c22a22,#ff6a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--red)}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:600}
+h3{font-size:19px;font-weight:600}h3 small{font-weight:400;color:var(--mut);font-size:13px;margin-left:6px}
+.han{font-family:"Noto Serif TC","Songti SC",serif;color:var(--mut);font-weight:400}
+.hero{background:#141414;color:#f2f1ed}
+.hero .in{max-width:1240px;margin:auto;padding:28px 20px 30px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:center}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:600;line-height:1.05;margin-bottom:12px}
+.hero p{color:#c8c6c0;max-width:56ch;margin:0 0 18px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
+.stats div{border-top:2px solid #3a3a38;padding-top:8px}.stats b{display:block;font-size:30px;font-weight:600;line-height:1.1;color:#fff}.stats small{color:#a9a7a1;font-size:13px}
+.stats div:first-child{border-color:#ff6a5c}.stats div:first-child b{color:#ff6a5c}
+.bar{height:8px;background:#2c2c2a;border-radius:4px;overflow:hidden;margin-bottom:18px}.bar i{display:block;height:100%;background:#ff6a5c;width:0;transition:width .4s}
+.btn.sec{background:var(--pan);color:var(--ink)}
+.btn,#nextBtn{display:inline-block;background:var(--red);color:#fff;border:0;border-radius:6px;padding:12px 18px;font:600 16px "Be Vietnam Pro",sans-serif;text-decoration:none;cursor:pointer;min-height:44px;text-align:left}
+#nextBtn{background:#ff6a5c;color:#141414;max-width:100%}
+.ring{width:100%;max-width:400px;display:block;margin:auto}
+.ring rect{fill:#f2f1ed}.ring text{fill:#c8c6c0;font:500 15px "Be Vietnam Pro",sans-serif}.ring .rg{fill:none;stroke:#2c2c2a;stroke-width:1}
+.ring .yang{fill:#f2f1ed}.ring .yin{fill:#c22a22}
+.tabs{border-bottom:1px solid var(--line);background:var(--bg);position:relative;z-index:2}
+.tabs .in{max-width:1240px;margin:auto;padding:0 20px;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center}
+.tabs a{display:inline-block;padding:12px 2px;color:var(--mut);text-decoration:none;font-weight:500;border-bottom:3px solid transparent;min-height:44px}
+.tabs a.on{color:var(--ink);border-color:var(--red)}
+.wrap{max-width:1240px;margin:auto;padding:24px 20px 60px;display:grid;grid-template-columns:330px minmax(0,1fr);gap:36px}
+aside{font-size:15px}
+.flt{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.flt button{font:500 14px "Be Vietnam Pro",sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:20px;padding:8px 14px;cursor:pointer;min-height:40px}
+.flt button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#nav details{border-top:1px solid var(--line);padding:6px 0}
+#nav summary{cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 8px;padding:8px 0;font-weight:600;list-style:none}
+#nav summary::-webkit-details-marker{display:none}
+#nav summary small{color:var(--mut);font-weight:500}
+.mini{grid-column:1/-1;height:4px;background:var(--pan);border-radius:2px;overflow:hidden;display:block}.mini b{display:block;height:100%;background:var(--red);width:0}
+#nav ol{list-style:none;margin:4px 0 8px;padding:0}
+#nav li a{display:flex;align-items:center;gap:10px;padding:7px 8px;border-radius:6px;color:var(--ink);text-decoration:none;min-height:40px}
+#nav li a:hover{background:var(--pan)}#nav li a.cur{background:var(--redbg)}
+#nav li a.rv .lt{font-style:italic;color:var(--mut)}
+#nav em{font-style:normal;font-size:12px;color:var(--mut);border:1px solid var(--line);border-radius:10px;padding:0 7px;margin-left:auto;white-space:nowrap}
+.tick{flex:none;width:18px;height:18px;border:2px solid var(--line);border-radius:50%}
+a.done .tick{background:var(--red);border-color:var(--red);box-shadow:inset 0 0 0 3px var(--bg)}
+a.star .lt::after{content:" ★";color:var(--red)}
+.empty{color:var(--mut)}
+main{max-width:760px}
+.crumb{color:var(--mut);font-size:14px;margin:0 0 10px}
+.sub{color:var(--mut)}
+main section{margin-top:28px}
+main ul,main ol{padding-left:1.3em}main li{margin:.3em 0}
+.key{background:var(--pan);border-left:3px solid var(--red);padding:12px 16px;margin:18px 0;border-radius:0 6px 6px 0}
+blockquote{margin:0 0 10px;font-size:19px;font-weight:500;padding-left:16px;border-left:3px solid var(--ink)}
+.hexhead{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;padding:18px;background:var(--pan);border-radius:10px}
+.hexhead svg .up,.rel svg .up,.map svg .up{fill:var(--up)}.hexhead svg .lo,.rel svg .lo,.map svg .lo{fill:var(--lo)}
+.cu{color:var(--up)}.cl{color:var(--lo)}
+.badge{display:inline-block;background:var(--redbg);color:var(--ink);padding:6px 12px;border-radius:6px;font-size:14px;margin:6px 0 0}
+.reveal{border:1px solid var(--line);border-radius:8px;padding:0 14px}
+.reveal summary{cursor:pointer;padding:12px 0;font-weight:500;color:var(--red);min-height:44px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:6px 0 14px}
+th,td{text-align:left;padding:8px 8px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{font-weight:600;color:var(--mut);font-size:13px}
+.y{color:var(--red);font-weight:600}
+.tt svg rect{fill:var(--ink)}
+.rels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-bottom:14px}
+.rel{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--ink);background:var(--pan);padding:10px;border-radius:8px}
+.rel span{display:flex;flex-direction:column}.rel small{color:var(--mut);font-size:13px;line-height:1.3}
+.hint{color:var(--mut);font-size:15px}
+.ask{background:var(--redbg);padding:16px 20px;border-radius:10px}
+.read li{color:var(--mut)}
+.track{border-top:2px solid var(--ink);padding-top:18px}
+.chk{display:flex;align-items:center;gap:10px;margin:6px 0;min-height:44px;cursor:pointer;flex-wrap:wrap}
+.chk input{width:22px;height:22px;accent-color:var(--red)}.chk small{color:var(--mut)}
+textarea{width:100%;font:16px/1.55 "Be Vietnam Pro",sans-serif;padding:12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);margin-top:8px;resize:vertical}
+textarea:focus,button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.saved{font-size:13px;color:var(--mut);margin:6px 0 0}
+.pn{display:flex;justify-content:space-between;gap:16px;margin-top:28px;flex-wrap:wrap}.pn a{text-decoration:none;font-weight:500;max-width:48%}.pn .nx{margin-left:auto;text-align:right}
+.steps{list-style:none;padding:0;counter-reset:s}.steps li{display:grid;grid-template-columns:minmax(0,1fr);padding:10px 0 10px 16px;border-left:3px solid var(--line);margin:0}.steps li:hover{border-color:var(--red)}.steps span{color:var(--mut);font-size:15px}
+.map{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:8px;margin-top:16px}
+.map a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 4px;border:1px solid var(--line);border-radius:8px;text-decoration:none;color:var(--ink);font-size:12.5px;text-align:center;line-height:1.25}
+.map a.met{border:2px solid var(--ink)}
+.map a.done{background:var(--redbg);border-color:var(--red)}
+.note{border-top:1px solid var(--line);padding-top:12px}.note p{white-space:pre-wrap}
+.quiz{background:var(--pan);border-radius:10px;padding:18px;text-align:center}.qf svg rect{fill:var(--ink)}
+.qo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+.qo button{font:500 16px "Be Vietnam Pro",sans-serif;padding:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;min-height:44px;cursor:pointer}
+.qo .ok{background:var(--red);color:#fff;border-color:var(--red)}.qo .no{text-decoration:line-through;color:var(--mut)}
+footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}footer .in{max-width:1240px;margin:auto;padding:20px}
+@media(max-width:900px){.wrap{grid-template-columns:minmax(0,1fr)}.hero .in{grid-template-columns:minmax(0,1fr)}.ring{max-width:260px}aside{order:2}main{order:1}.map{grid-template-columns:repeat(4,minmax(0,1fr))}.rels{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.hexhead{grid-template-columns:minmax(0,1fr)}.hexhead svg{width:96px;height:96px}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.qo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="hero"><div class="in">
+<div>
+<h1>Học Kinh Dịch theo Nghĩa lý</h1>
+<p>Lộ trình tự học cho người mới: từ âm dương, bát quái và ngữ pháp của một quẻ đến trọn 64 quẻ. Học để hiểu đạo lý ứng xử theo thời, không để bói toán.</p>
+<div class="stats">
+<div><b id="pPct">0%</b><small>hoàn thành</small></div>
+<div><b><span id="pDone">0</span>/<span id="pTot">0</span></b><small>bài đã học</small></div>
+<div><b><span id="pHex">0</span>/64</b><small>quẻ đã học</small></div>
+<div><b id="pWeek">0</b><small>bài trong 7 ngày qua</small></div>
+</div>
+<div class="bar"><i id="pBar"></i></div>
+<button id="nextBtn" data-id="">Học tiếp</button>
+</div>
+<div id="ringBox"></div>
+</div></header>
+<nav class="tabs"><div class="in"><a href="#">Lộ trình</a><a href="#ban-do">Bản đồ 64 quẻ</a><a href="#ghi-chu">Sổ ghi chép</a><a href="#sao-luu">Sao lưu</a></div></nav>
+<div class="wrap">
+<aside><div class="flt"><button data-f="all" class="on">Tất cả</button><button data-f="todo">Chưa học</button><button data-f="star">Cần ôn lại</button></div><div id="nav"></div></aside>
+<main id="main"></main>
+</div>
+<footer><div class="in">Nội dung tổng hợp từ kinh văn Chu Dịch, Thập Dực, cách giảng của Trình Di, Chu Hi và sách Dịch Học Tinh Hoa (Nguyễn Duy Cần), Tìm Về Cội Nguồn Kinh Dịch (Nguyễn Vũ Tuấn Anh). Phần “diễn giải” là tóm lược, hãy đối chiếu với sách gốc khi học sâu.</div></footer>
+<script>
+const PARTS=[
+{id:'p1',name:'Phần 1. Nhập môn: Dịch là gì',goal:'Hiểu Kinh Dịch là sách gì, ba nghĩa của chữ Dịch, Thái Cực và Âm Dương, và vì sao chọn con đường Nghĩa lý.'},
+{id:'p2',name:'Phần 2. Từ Lưỡng nghi đến Bát quái',goal:'Nắm chắc tám quẻ đơn: hình, tượng, đức tính và hai cách sắp xếp Tiên thiên, Hậu thiên.'},
+{id:'p3',name:'Phần 3. Ngữ pháp của một quẻ',goal:'Đọc được cấu trúc quẻ kép: hào vị, Trung, Chánh, Ứng, Tỷ, Thừa, Thặng, hỗ quái, các lời đoán và tinh thần Thời.'},
+{id:'p4',name:'Phần 4. Thượng kinh: quẻ 1 đến 30',goal:'Đi qua 30 quẻ đầu, từ Càn Khôn (trời đất) đến Khảm Ly (nước lửa): đạo của tự nhiên và trời đất.'},
+{id:'p5',name:'Phần 5. Hạ kinh: quẻ 31 đến 64',goal:'Đi qua 34 quẻ sau, từ Hàm Hằng (cảm ứng, bền lâu) đến Ký Tế Vị Tế: đạo của con người và nhân sự.'},
+{id:'p6',name:'Phần 6. Tổng ôn và sống với Dịch',goal:'Nối 64 quẻ thành một mạch, đọc Hệ Từ, và tự đọc một quẻ trọn vẹn bằng con mắt Nghĩa lý.'}
+];
+
+const DHTH='Dịch Học Tinh Hoa (Nguyễn Duy Cần)';
+const L0=[
+/* ---------- PHẦN 1 ---------- */
+{id:'n1',part:'p1',title:'Kinh Dịch là gì? Ba nghĩa của chữ Dịch',time:45,
+body:`<p>Kinh Dịch (易經), còn gọi là Chu Dịch, là bộ sách cổ nhất của Trung Hoa, đứng đầu Ngũ Kinh. Lõi của sách là <b>64 quẻ</b>, mỗi quẻ gồm 6 vạch (hào) liền hoặc đứt, kèm lời Thoán (nói về cả quẻ) và lời Hào (nói về từng vạch). Lớp thứ hai là <b>Thập Dực</b>, mười thiên chú giải, nơi tư tưởng triết học được nói ra rõ nhất.</p>
+<p>Chữ <b>Dịch</b> theo truyền thống có ba nghĩa, được Nguyễn Duy Cần trình bày ở Chương III:</p>
+<ul><li><b>Biến dịch</b>: vạn vật luôn đổi thay, không có gì đứng yên. Ngày nối đêm, thịnh nối suy.</li>
+<li><b>Bất dịch</b>: trong cái đổi thay có cái không đổi, đó là <i>quy luật</i> của sự đổi thay. Mùa đổi nhưng trật tự bốn mùa không đổi.</li>
+<li><b>Giản dị</b> (giản dịch): cái lý ấy rất đơn giản, chỉ từ hai vạch âm và dương mà diễn ra vô cùng.</li></ul>
+<p>Học Dịch theo triết học là học cách <b>nhìn ra quy luật bất dịch trong dòng biến dịch</b>, để biết mình đang ở <i>thời</i> nào và nên cư xử ra sao. Câu hỏi của người học Nghĩa lý không phải “chuyện gì sẽ xảy ra?” mà là “trong hoàn cảnh này, người quân tử nên làm gì?”.</p>
+<div class="key">Ba ý cần nhớ: Dịch là sách về sự biến đổi; trong biến đổi có quy luật; quy luật ấy giản dị.</div>`,
+reflect:['Hãy kể một việc trong đời bạn đã thay đổi hoàn toàn. Trong sự thay đổi đó, điều gì vẫn không đổi?','Vì sao một quy luật “giản dị” lại có thể giải thích được nhiều điều phức tạp?'],
+read:[DHTH+' – Chương III: Dịch là gì (Biến dịch, Bất dịch, Giản dị)','Tìm Về Cội Nguồn Kinh Dịch (Nguyễn Vũ Tuấn Anh) – phần mở đầu']},
+
+{id:'n2',part:'p1',title:'Thái Cực: một nguồn, vạn vật',time:45,
+body:`<p>Hệ Từ truyện viết: <i>“Dịch hữu Thái Cực, thị sinh Lưỡng nghi, Lưỡng nghi sinh Tứ tượng, Tứ tượng sinh Bát quái.”</i> Thái Cực là cái <b>nhất nguyên</b>, cái gốc chưa phân chia, từ đó sinh ra âm dương và vạn vật.</p>
+<p>Ba đặc tính hay được nhấn mạnh: <b>vô hình</b> (không nắm bắt được bằng giác quan), <b>trung tâm</b> (có mặt trong mọi vật, như tâm của vòng tròn), <b>nhất nguyên</b> (âm dương không phải hai thứ tách rời mà là hai mặt của một thể).</p>
+<p>Thái Cực đồ ☯ là hình ảnh quen thuộc: hai nửa đen trắng ôm lấy nhau, trong trắng có chấm đen, trong đen có chấm trắng. Hình ấy nói rằng âm dương <b>nương nhau, chứa nhau và chuyển hóa vào nhau</b>.</p>
+<p>Với người học Nghĩa lý, Thái Cực gợi một thái độ: nhìn mọi đối lập như hai mặt của một tổng thể, không vội chọn phe. Chu Hi nói “mỗi vật đều có một Thái Cực”, tức mỗi người, mỗi việc đều có cái lý trọn vẹn của nó.</p>
+<div class="key">Đây là bài Ngày 2 trong giáo trình 30 ngày bạn đã bắt đầu. Nếu đã học rồi, hãy đọc lại nhanh và đánh dấu hoàn thành.</div>`,
+reflect:['Trong công việc của bạn, có hai điều tưởng đối lập nhưng thật ra cần nhau không?','“Mỗi vật có một Thái Cực” có ý nghĩa gì khi bạn nhìn một con người cụ thể?'],
+read:[DHTH+' – Chương II.A: Thái cực và Lưỡng nghi','Dịch Kinh và Đông Y – phần Thái Cực']},
+
+{id:'n3',part:'p1',title:'Âm Dương: hai mặt của một lẽ',time:50,
+body:`<p>Dương (vạch liền ⚊) tượng cho cứng, động, sáng, tiến ra; Âm (vạch đứt ⚋) tượng cho mềm, tĩnh, tối, thu vào. Đây không phải tốt và xấu, mà là <b>hai khuynh hướng</b> cần nhau.</p>
+<p>Bốn quy luật cơ bản của âm dương:</p>
+<ul><li><b>Đối lập</b>: có sáng mới biết tối.</li>
+<li><b>Hỗ căn</b> (nương nhau): không có cái này thì không có cái kia.</li>
+<li><b>Tiêu trưởng</b>: cái này lớn lên thì cái kia nhỏ đi, như ngày dài thì đêm ngắn.</li>
+<li><b>Chuyển hóa</b>: đến cực thì đổi chiều, “vật cực tất phản”.</li></ul>
+<p>Nguyễn Duy Cần nhấn mạnh: <b>âm trong dương, dương trong âm</b>, và âm dương “không đầu mối”, nghĩa là không có điểm bắt đầu tuyệt đối. Bốn quẻ Thái, Bĩ, Bác, Phục bạn đã học chính là bức tranh tiêu trưởng của âm dương.</p>
+<p>Ghi nhớ thuật ngữ: trong lời hào, dương gọi là <b>Cửu</b> (九, số 9), âm gọi là <b>Lục</b> (六, số 6).</p>`,
+reflect:['Hãy tìm một ví dụ “vật cực tất phản” trong đời sống hoặc trong cộng đồng bạn làm việc.','Bạn thường nghiêng về phía dương (hành động) hay âm (lắng nghe)? Lúc nào cần cân bằng lại?'],
+read:[DHTH+' – Chương II.A: Âm trong Dương, Dương trong Âm; Âm Dương không đầu mối','Nguồn gốc thuyết âm dương ngũ hành và tính chất sinh khắc']},
+
+{id:'n4',part:'p1',title:'Kinh Dịch hình thành thế nào',time:40,
+body:`<p>Theo truyền thống, Kinh Dịch là công trình của “bốn thánh”:</p>
+<ul><li><b>Phục Hy</b> vạch ra tám quẻ đơn (bát quái).</li>
+<li><b>Văn Vương</b> chồng thành 64 quẻ và viết <b>Thoán từ</b> (lời cho cả quẻ).</li>
+<li><b>Chu Công</b> viết <b>Hào từ</b> (lời cho 384 hào).</li>
+<li><b>Khổng Tử</b> (và môn đệ) viết <b>Thập Dực</b>: Thoán truyện (2), Tượng truyện (2), Hệ Từ truyện (2), Văn Ngôn, Thuyết quái, Tự quái, Tạp quái.</li></ul>
+<p>Giới nghiên cứu hiện đại cho rằng sách hình thành dần qua nhiều thế kỷ, và Thập Dực phần lớn do học giả đời Chiến Quốc đến Hán soạn. Nguyễn Vũ Tuấn Anh còn đưa ra giả thuyết về cội nguồn Việt của Dịch. Đây là những tranh luận học thuật; với người học triết, điều quan trọng là <b>phân biệt hai lớp</b>: Kinh (quẻ, Thoán từ, Hào từ) và Truyện (Thập Dực, nơi triết lý được viết ra).</p>
+<div class="key">Trang web này ghi rõ khi nào trích kinh văn, khi nào là diễn giải. Đại Tượng ở mỗi quẻ là kinh văn (Tượng truyện); phần “ý chính” là diễn giải tổng hợp.</div>`,
+reflect:['Vì sao việc phân biệt Kinh và Truyện lại quan trọng với người học Nghĩa lý?'],
+read:[DHTH+' – Chương I: Sách Chu Dịch, Nội dung và tác giả, Thập Dực','Tìm Về Cội Nguồn Kinh Dịch (Nguyễn Vũ Tuấn Anh)']},
+
+{id:'n5',part:'p1',title:'Hai dòng Dịch học: Tượng số và Nghĩa lý',time:40,
+body:`<p>Từ đời Hán, Dịch học chia hai dòng lớn:</p>
+<ul><li><b>Tượng số</b>: chú trọng hình tượng và con số, dùng để bói, tính lịch, phong thủy (Kinh Phòng, Thiệu Ung với Mai Hoa Dịch Số…).</li>
+<li><b>Nghĩa lý</b>: chú trọng ý nghĩa đạo lý trong lời quẻ, lời hào. Mở đầu là <b>Vương Bật</b> (đời Ngụy, “được ý thì quên tượng”), phát triển mạnh với <b>Trình Di</b> (Trình thị Dịch truyện) và <b>Chu Hi</b> (Chu Dịch bản nghĩa) đời Tống.</li></ul>
+<p>Con đường bạn chọn là <b>Nghĩa lý</b>. Điều đó không có nghĩa là bỏ hẳn tượng (vì không hiểu tượng thì không đọc được lời), mà là dùng tượng để <b>hiểu đạo lý ứng xử</b>, không dùng để đoán việc.</p>
+<p>Cách đọc nhất quán mà trang này theo: lấy <b>lời kinh và Thập Dực</b> làm gốc, tham chiếu cách giảng của Trình Di và Chu Hi, đối chiếu với Dịch Học Tinh Hoa. Khi các nhà khác nhau, trang sẽ nói rõ.</p>`,
+reflect:['Bạn mong Kinh Dịch giúp mình điều gì trong đời sống? Viết ra một câu làm “la bàn” cho cả lộ trình.'],
+read:[DHTH+' – Chương I: Các phái của Dịch học']},
+
+{id:'r1',part:'p1',review:true,title:'Ôn tập Phần 1',time:30,
+body:`<p>Hãy tự trả lời không nhìn sách, rồi đối chiếu lại:</p>
+<ol><li>Ba nghĩa của chữ Dịch là gì? Cho mỗi nghĩa một ví dụ của riêng bạn.</li>
+<li>Thái Cực sinh ra gì, theo thứ tự nào?</li>
+<li>Kể bốn quy luật của âm dương.</li>
+<li>Kinh gồm những phần nào? Truyện gồm những phần nào?</li>
+<li>Nghĩa lý khác Tượng số ở câu hỏi cốt lõi nào?</li></ol>
+<p>Viết vào ô ghi chú một đoạn ngắn: “Kinh Dịch, với mình, là…”.</p>`,
+reflect:[],read:[]},
+
+/* ---------- PHẦN 2 ---------- */
+{id:'b1',part:'p2',title:'Tứ tượng và sự ra đời của tám quẻ',time:40,
+body:`<p>Chồng hai vạch được bốn hình (<b>Tứ tượng</b>); chồng ba vạch được tám hình (<b>Bát quái</b>). Ba vạch được đọc <b>từ dưới lên</b>: vạch dưới cùng là gốc.</p>
+<p>Tên gọi Tứ tượng có hai cách ghi khác nhau, và đây là chỗ các sách hay vênh:</p>
+<ul><li>Theo Chu Hi: Thái dương (hai dương), Thiếu âm (dương dưới, âm trên), Thiếu dương (âm dưới, dương trên), Thái âm (hai âm). Từ đó Càn Đoài thuộc Thái dương, Ly Chấn thuộc Thiếu âm, Tốn Khảm thuộc Thiếu dương, Cấn Khôn thuộc Thái âm.</li>
+<li>Dịch Học Tinh Hoa ghi ngược tên hai tượng giữa: Ly Chấn thuộc <b>Thiếu dương</b>, Tốn Khảm thuộc <b>Thiếu âm</b>, và giải thích lý do ở chương II.B.</li></ul>
+<p>Bạn không cần chọn ngay. Điều quan trọng là thấy được quy trình: một vạch thành hai, hai thành bốn, bốn thành tám, tám chồng lên nhau thành 64. Đó là “nhất phân vi nhị” liên tục.</p>
+<p>Một nguyên tắc hữu ích từ Hệ Từ: <b>“dương quái đa âm, âm quái đa dương”</b>. Quẻ nào có ít hào hơn thì hào ít ấy làm chủ. Chấn, Khảm, Cấn chỉ có một dương nên là quẻ dương (con trai); Tốn, Ly, Đoài chỉ có một âm nên là quẻ âm (con gái).</p>`,
+reflect:['Vì sao hào “ít” lại làm chủ? Liên hệ với vai trò của một người khác biệt trong một nhóm.'],
+read:[DHTH+' – Chương II.B: Tứ tượng; II.C: Thái cực, Lưỡng nghi, Tứ tượng']},
+
+{id:'b2',part:'p2',title:'Tám quẻ đơn: hình, tượng và đức',time:60,trigrams:true,
+body:`<p>Đây là bảng chữ cái của Dịch. Hãy thuộc lòng cả bốn cột: <b>hình</b>, <b>tượng thiên nhiên</b>, <b>đức tính</b> (theo Thuyết quái truyện) và <b>vai trong gia đình</b>.</p>
+<div id="trigramTable"></div>
+<p>Câu Thuyết quái cần thuộc: <i>“Càn kiện dã, Khôn thuận dã, Chấn động dã, Tốn nhập dã, Khảm hãm dã, Ly lệ dã, Cấn chỉ dã, Đoài duyệt dã.”</i></p>
+<p>Mẹo nhớ hình (từ Chu Hi): Càn tam liên, Khôn lục đoạn, Chấn ngưỡng vu (ngửa như cái chén), Cấn phúc uyển (úp như cái bát), Ly trung hư (giữa rỗng), Khảm trung mãn (giữa đầy), Đoài thượng khuyết (trên khuyết), Tốn hạ đoạn (dưới đứt).</p>`,
+reflect:['Chọn một quẻ đơn giống tính cách bạn nhất và một quẻ bạn cần học hỏi nhất. Vì sao?'],
+read:['Thuyết quái truyện (Thập Dực)',DHTH+' – Chương I.A: Phù hiệu']},
+
+{id:'b3',part:'p2',title:'Tiên thiên và Hậu thiên bát quái',time:45,
+body:`<p>Tám quẻ được xếp thành vòng theo hai cách:</p>
+<ul><li><b>Tiên thiên</b> (gán cho Phục Hy): xếp theo <b>cặp đối đãi</b>, Càn đối Khôn, Ly đối Khảm, Chấn đối Tốn, Cấn đối Đoài. Đây là trật tự của <i>bản thể</i>, âm dương cân bằng.</li>
+<li><b>Hậu thiên</b> (gán cho Văn Vương): xếp theo <b>vòng lưu hành</b> của bốn mùa và phương hướng: Chấn Đông, Tốn Đông Nam, Ly Nam, Khôn Tây Nam, Đoài Tây, Càn Tây Bắc, Khảm Bắc, Cấn Đông Bắc. Đây là trật tự của <i>công dụng</i>, sự vận hành trong thời gian.</li></ul>
+<p>Thuyết quái truyện có câu mô tả vòng Hậu thiên: <i>“Đế xuất hồ Chấn, tề hồ Tốn, tương kiến hồ Ly, trí dịch hồ Khôn, thuyết ngôn hồ Đoài, chiến hồ Càn, lao hồ Khảm, thành ngôn hồ Cấn.”</i></p>
+<p>Ý triết học: Tiên thiên là <b>thể</b> (cái vốn có), Hậu thiên là <b>dụng</b> (cái đang vận hành). Học Nghĩa lý chủ yếu dùng tượng và đức của quẻ; phương vị Hậu thiên quan trọng hơn với phong thủy, nên bạn chỉ cần nắm ý.</p>`,
+reflect:['Thể và dụng: trong tổ chức của bạn, đâu là “thể” (giá trị gốc) và đâu là “dụng” (cách vận hành)?'],
+read:[DHTH+' – Phụ lục I: Từ Tiên thiên qua Hậu thiên Bát quái','Bí ẩn của phong thủy (đọc thêm nếu tò mò về phương vị)']},
+
+{id:'b4',part:'p2',title:'Hà Đồ, Lạc Thư và Ngũ hành (đọc để biết)',time:35,
+body:`<p>Hà Đồ và Lạc Thư là hai đồ hình số tương truyền gắn với nguồn gốc bát quái. Hà Đồ liên hệ với Tiên thiên và ngũ hành tương sinh (“Thiên nhất sinh Thủy, địa lục thành chi…”); Lạc Thư liên hệ với Hậu thiên và chín cung.</p>
+<p>Ngũ hành (Kim, Mộc, Thủy, Hỏa, Thổ) vốn là một hệ thống riêng, về sau được ghép với bát quái: Càn Đoài thuộc Kim, Chấn Tốn thuộc Mộc, Khảm thuộc Thủy, Ly thuộc Hỏa, Khôn Cấn thuộc Thổ.</p>
+<p>Với con đường Nghĩa lý, phần này <b>chỉ cần biết để đọc sách không bị lạ</b>. Lời kinh của 64 quẻ hầu như không dùng ngũ hành; Tượng số và phong thủy mới dùng nhiều.</p>`,
+reflect:['Ghi lại một điều bạn thấy thú vị và một điều bạn còn nghi ngờ về Hà Đồ, Lạc Thư.'],
+read:[DHTH+' – Hà Đồ, Hà Đồ và Ngũ Hành, Lạc Thư','Nguồn gốc thuyết âm dương ngũ hành và tính chất sinh khắc']},
+
+{id:'r2',part:'p2',review:true,title:'Ôn tập Phần 2: thuộc lòng tám quẻ',time:30,trigramQuiz:true,
+body:`<p>Bài ôn này có một trò luyện nhỏ: trang hiện hình một quẻ đơn, bạn chọn tên đúng. Hãy luyện đến khi đúng 8 trên 8 liên tiếp.</p><div id="tq"></div>
+<p>Sau đó tự trả lời:</p><ol><li>Đức tính của tám quẻ theo Thuyết quái?</li><li>Bốn cặp đối đãi của Tiên thiên?</li><li>Quẻ nào là trưởng nam, trung nữ, thiếu nam…?</li></ol>`,
+reflect:[],read:[]},
+
+/* ---------- PHẦN 3 ---------- */
+{id:'c1',part:'p3',title:'Quẻ kép: nội quái, ngoại quái và cách gọi tên',time:40,
+body:`<p>Một quẻ kép (trùng quái) gồm 6 hào, đếm <b>từ dưới lên</b>. Ba hào dưới (1, 2, 3) là <b>nội quái</b> (hạ quái); ba hào trên (4, 5, 6) là <b>ngoại quái</b> (thượng quái).</p>
+<p>Nội quái là bên trong, là mình, là cái gốc; ngoại quái là bên ngoài, là hoàn cảnh, là cái đang tới.</p>
+<p>Tên đầy đủ gọi <b>tượng ngoại quái trước, tượng nội quái sau, rồi tên quẻ</b>. Ví dụ Hỏa Trạch Khuê: trên Ly (Hỏa), dưới Đoài (Trạch). Phong Sơn Tiệm: trên Tốn (Phong), dưới Cấn (Sơn). Tám quẻ có trên dưới giống nhau gọi là <b>Thuần</b> (Thuần Càn, Thuần Đoài…).</p>
+<div class="key">Lỗi hay gặp: nhóm nhầm hào khi dựng quẻ. Luôn đếm hào 1 ở dưới cùng; hào 1 đến 3 là nội quái. Ở mỗi bài quẻ, trang này vẽ sẵn và tô màu hai quái để bạn kiểm tra.</div>`,
+reflect:['Nhìn quẻ Thủy Hỏa Ký Tế: nội quái là gì, ngoại quái là gì? Hình ảnh nước trên lửa gợi bạn điều gì?'],
+read:[DHTH+' – Chương I.A: Thứ tự các quẻ']},
+
+{id:'c2',part:'p3',title:'Hào vị và cách gọi tên hào',time:45,
+body:`<p><b>Gọi tên hào</b>: hào dương gọi Cửu, hào âm gọi Lục. Hào 1 gọi <b>Sơ</b>, hào 6 gọi <b>Thượng</b>, đặt chữ chỉ vị trí lên trước; hào 2 đến 5 đặt chữ Cửu/Lục lên trước.</p>
+<p>Ví dụ: Sơ Cửu, Lục Nhị, Cửu Tam, Lục Tứ, Cửu Ngũ, Thượng Lục.</p>
+<p><b>Ý nghĩa của sáu vị</b> (theo cách giảng phổ biến):</p>
+<ul><li>Hào 1: khởi đầu, người dưới, chưa có vị.</li>
+<li>Hào 2: người thừa hành có năng lực, ở giữa nội quái.</li>
+<li>Hào 3: ranh giới nội ngoại, chỗ dễ nguy, “tam đa hung”.</li>
+<li>Hào 4: gần vua (cận thần), “tứ đa cụ” (nhiều lo sợ).</li>
+<li>Hào 5: vị chủ, người lãnh đạo, “ngũ đa công”.</li>
+<li>Hào 6: đã đến cực, vượt ra ngoài cuộc, hoặc đã quá đà.</li></ul>
+<p><b>Tam tài</b>: hào 1, 2 là Địa; hào 3, 4 là Nhân; hào 5, 6 là Thiên. Con người đứng giữa trời đất.</p>
+<p>Hệ Từ hạ: <i>“Nhị đa dự, tứ đa cụ… tam đa hung, ngũ đa công.”</i></p>`,
+reflect:['Bạn đang ở “hào” nào trong tổ chức hoặc trong một dự án hiện tại? Vị trí ấy có những thử thách gì?'],
+read:['Hệ Từ hạ truyện, chương 9']},
+
+{id:'c3',part:'p3',title:'Trung và Chánh',time:50,
+body:`<p>Hai khái niệm này <b>độc lập</b> với nhau. Hãy hỏi hai câu khác nhau:</p>
+<ul><li><b>Trung</b> hỏi: hào đang đứng ở vị trí số mấy? Hào <b>2</b> (giữa nội quái) và hào <b>5</b> (giữa ngoại quái) là <b>đắc trung</b>, bất kể âm hay dương.</li>
+<li><b>Chánh</b> hỏi: hào có hợp vị không? Vị lẻ (1, 3, 5) là dương vị, vị chẵn (2, 4, 6) là âm vị. Dương ở vị lẻ, âm ở vị chẵn là <b>đắc chánh</b> (đắc vị); ngược lại là bất chánh (thất vị).</li></ul>
+<p>Hội đủ cả hai là <b>trung chánh</b>: Lục Nhị (âm ở hào 2) và Cửu Ngũ (dương ở hào 5). Hào 5 dương với hào 2 âm, lại ứng nhau, là thế đẹp nhất.</p>
+<p>Dịch Học Tinh Hoa nói: <i>“Hễ được trung chánh thì Kiết; bất trung bất chánh thì Hung, Hối, Lẫn”</i>, và <i>“đắc chánh chưa ắt đắc trung, đắc trung thì không bao giờ không chánh”</i>. Ý là: biết giữ chừng mực thì hành xử tự nhiên đúng đắn, dù vị trí ban đầu có lệch.</p>
+<div class="key">Ví dụ bạn đã học, quẻ Khuê: hào 1 đắc chánh không trung; hào 2 và hào 5 đắc trung nhưng bất chánh. Ở mỗi bài quẻ, trang này tự lập bảng Trung, Chánh, Ứng để bạn luyện.</div>`,
+reflect:['Kể một lần bạn “đắc trung mà bất chánh”: ở sai vị trí nhưng nhờ giữ chừng mực mà vẫn ổn.'],
+read:[DHTH+' – Chương IV.B: Trung Chánh']},
+
+{id:'c4',part:'p3',title:'Ứng, Tỷ, Thừa và Thặng: quan hệ giữa các hào',time:50,
+body:`<p>Hào không đứng một mình. Bốn quan hệ chính:</p>
+<ul><li><b>Ứng</b> (應): hào 1 với 4, 2 với 5, 3 với 6, tức hai hào cùng vị trí trong hai quái. Một âm một dương là <b>có ứng</b> (tương ứng, hô ứng được nhau). Cùng âm hoặc cùng dương là <b>vô ứng</b> (địch ứng). Cặp quan trọng nhất là 2 với 5: người thừa hành và người lãnh đạo.</li>
+<li><b>Tỷ</b> (比): quan hệ giữa hai hào <b>liền kề</b>, sự gần gũi, thân cận. Âm dương liền nhau thì dễ thân. Hào 4 tỷ với hào 5 là quan hệ cận thần với vua.</li>
+<li><b>Thừa</b> (承, nâng đỡ): hào ở <b>dưới</b> đối với hào liền trên. Âm ở dưới đỡ dương ở trên là <b>thuận</b>.</li>
+<li><b>Thặng</b> (乘, cưỡi lên): hào ở <b>trên</b> đối với hào liền dưới. Âm ở trên cưỡi lên dương là <b>nghịch</b>, thường gặp khó.</li></ul>
+<p>Lưu ý thuật ngữ: một số sách tiếng Việt dùng chữ “thừa” cho cả hai nghĩa 承 và 乘. Trang này tách ra Thừa (đỡ) và Thặng (cưỡi) để khỏi lẫn.</p>
+<p>Ứng như mối quan hệ từ xa (đối tác, cấp trên cấp dưới); Tỷ, Thừa, Thặng như quan hệ với người ngồi cạnh. Khi đọc một hào, hãy hỏi: hào này có ai hô ứng? Ai ngay sát? Đỡ ai, cưỡi ai?</p>`,
+reflect:['Trong công việc, ai là “ứng” của bạn (người ở xa nhưng cùng chí hướng)? Ai là “tỷ” (người sát bên)?'],
+read:[DHTH+' – Chương IV','Dịch Tự Bản Nghĩa (Chu Hi) – lời giảng các hào có nhắc ứng, tỷ']},
+
+{id:'c5',part:'p3',title:'Hỗ quái, Thác quái, Tổng quái',time:45,
+body:`<p>Từ một quẻ có thể nhìn ra những quẻ khác, như nhìn một việc từ nhiều phía:</p>
+<ul><li><b>Hỗ quái</b> (互卦): lấy hào <b>2, 3, 4</b> làm nội quái mới, hào <b>3, 4, 5</b> làm ngoại quái mới. Hỗ quái cho thấy <i>cái ẩn bên trong</i>, diễn biến bên trong của sự việc.</li>
+<li><b>Thác quái</b> (錯卦, còn gọi đối quái, bàng thông): <b>đổi tất cả</b> âm thành dương, dương thành âm. Đó là mặt đối lập hoàn toàn.</li>
+<li><b>Tổng quái</b> (綜卦, còn gọi phản quái, quẻ lật): <b>lật ngược</b> quẻ, hào 6 thành hào 1. Đó là cùng việc ấy nhìn từ phía người kia.</li></ul>
+<p>Ví dụ kiểm tra: Thuần Đoài (☱ trên ☱). Hào 2, 3, 4 là dương, âm, dương: Ly. Hào 3, 4, 5 là âm, dương, dương: Tốn. Vậy hỗ quái là <b>Phong Hỏa Gia Nhân</b> (Tốn trên, Ly dưới).</p>
+<p>Thứ tự 64 quẻ của Văn Vương phần lớn đi theo <b>cặp tổng</b> (Truân và Mông, Thái và Bĩ…); 8 quẻ lật lại vẫn y nguyên thì đi theo <b>cặp thác</b> (Càn Khôn, Di Đại Quá, Khảm Ly, Trung Phu Tiểu Quá).</p>
+<div class="key">Ở mỗi bài quẻ, trang tự tính hỗ, thác, tổng để bạn đối chiếu. Hãy tự tính trước rồi mới mở xem.</div>`,
+reflect:['Tổng quái là “cùng việc nhìn từ phía bên kia”. Hãy thử nhìn một mâu thuẫn bạn đang gặp từ phía người kia.'],
+read:['Dịch Học Tạp Dụng – phần hỗ quái, biến quái']},
+
+{id:'c6',part:'p3',title:'Các lớp lời trong một quẻ',time:40,
+body:`<p>Khi mở một quẻ trong sách, bạn sẽ gặp các lớp lời sau, theo thứ tự thường in:</p>
+<ol><li><b>Thoán từ</b> (quái từ): lời kinh cho cả quẻ. Ví dụ Càn: “Nguyên, hanh, lợi, trinh.”</li>
+<li><b>Thoán truyện</b>: lời giải thích Thoán từ (Thập Dực).</li>
+<li><b>Đại Tượng</b>: một câu nói về hình tượng hai quái và bài học cho người quân tử. Đây là lớp <b>triết lý ứng xử</b> rõ nhất, rất hợp người học Nghĩa lý.</li>
+<li><b>Hào từ</b>: lời kinh cho từng hào.</li>
+<li><b>Tiểu Tượng</b>: lời giải thích ngắn cho từng hào.</li>
+<li><b>Văn Ngôn</b>: chỉ có ở Càn và Khôn, giảng sâu hai quẻ gốc.</li></ol>
+<p>Gợi ý cách học mỗi quẻ: đọc Đại Tượng trước để nắm “tinh thần”, rồi Thoán từ, rồi đi qua sáu hào như sáu giai đoạn của một thời.</p>`,
+reflect:['Đọc Đại Tượng quẻ Càn: “Thiên hành kiện, quân tử dĩ tự cường bất tức.” Bạn hiểu “tự cường bất tức” trong đời mình thế nào?'],
+read:['Ý nghĩa 64 quẻ 384 hào','Dịch Tự Bản Nghĩa']},
+
+{id:'c7',part:'p3',title:'Ngôn ngữ đoán: Nguyên Hanh Lợi Trinh, Cát Hung Hối Lận',time:40,
+body:`<p><b>Bốn đức của Càn</b> theo Văn Ngôn: <b>Nguyên</b> là đầu của điều thiện; <b>Hanh</b> là sự hội tụ, thông suốt; <b>Lợi</b> là sự hài hòa của nghĩa; <b>Trinh</b> là cái gốc vững của việc làm (bền chính). Người học Nghĩa lý đọc “lợi trinh” là “lợi ở chỗ giữ bền điều chính”.</p>
+<p><b>Các lời đoán</b>, theo Hệ Từ:</p>
+<ul><li><b>Cát</b> (吉): tốt, được. <b>Hung</b> (凶): xấu, mất.</li>
+<li><b>Hối</b> (悔): ăn năn. Đang từ chỗ xấu quay về tốt.</li>
+<li><b>Lận</b> (吝): hối tiếc, hẹp hòi. Đang từ chỗ tốt trượt về xấu.</li>
+<li><b>Lệ</b> (厲): nguy, cần cảnh giác.</li>
+<li><b>Vô cựu</b> (无咎): không lỗi, nhờ biết sửa mình.</li></ul>
+<p>Hệ Từ viết: <i>“Hối lận giả, ưu ngu chi tượng dã”</i> (hối và lận là hình ảnh của lo lắng) và <i>“Vô cựu giả, thiện bổ quá dã”</i> (vô cựu là khéo sửa lỗi). Với Nghĩa lý, lời đoán không phải định mệnh mà là <b>hệ quả của cách hành xử</b>.</p>`,
+reflect:['Hối và Lận khác nhau ở hướng đi. Gần đây bạn đang “hối” hay “lận” ở việc nào?'],
+read:['Hệ Từ thượng truyện, chương 2 và 3','Văn Ngôn truyện (quẻ Càn)']},
+
+{id:'c8',part:'p3',title:'Thời: linh hồn của Dịch',time:45,
+body:`<p>Mỗi quẻ là một <b>thời</b> (時): một hoàn cảnh có tính chất riêng. Có thời Truân (khó khăn ban đầu), thời Độn (nên lui), thời Cách (đổi mới)… Sáu hào là sáu vị trí, sáu giai đoạn trong thời ấy.</p>
+<p>Tinh thần cốt lõi là <b>tùy thời</b>: cùng một hành động, đúng thời là đức, sai thời là lỗi. Thoán truyện nhiều quẻ khen “thời nghĩa đại hĩ tai” (ý nghĩa của thời lớn thay!).</p>
+<p>Nguyễn Duy Cần đặt Thời và Trung chánh làm hai chương kết của Dịch Học Tinh Hoa: <b>biết thời</b> để hiểu hoàn cảnh, <b>giữ trung</b> để hành xử. Đó là “thời trung” mà Nho gia đề cao.</p>
+<p>Câu hỏi của người học Nghĩa lý khi gặp một quẻ: “Đây là thời gì? Tôi đang ở hào nào? Người quân tử ở vị trí này nên làm gì?”</p>`,
+reflect:['Bạn đang sống trong “thời” nào? Đặt cho nó một cái tên giống tên quẻ.'],
+read:[DHTH+' – Chương IV.A: Thời']},
+
+{id:'c9',part:'p3',title:'Phương pháp đọc một quẻ theo Nghĩa lý',time:50,
+body:`<p>Bảy bước dùng cho mọi quẻ ở Phần 4 và 5:</p>
+<ol><li><b>Dựng quẻ</b>: vẽ 6 hào, xác định nội quái (1 đến 3), ngoại quái (4 đến 6).</li>
+<li><b>Đọc tượng</b>: hai quái gặp nhau tạo hình ảnh gì? (Ví dụ Sơn Thượng Hữu Mộc của Tiệm.)</li>
+<li><b>Đọc đức</b>: đức tính trong và ngoài là gì? (Ví dụ Thái: trong kiện, ngoài thuận.)</li>
+<li><b>Đọc tên và Thoán từ</b>: thời này là thời gì?</li>
+<li><b>Đọc Đại Tượng</b>: người quân tử học được gì?</li>
+<li><b>Đọc sáu hào</b>: xét Trung, Chánh, Ứng, Tỷ, rồi đọc hào từ như sáu giai đoạn. Tìm <b>hào chủ</b> (thường là hào 5, hoặc hào “ít” nhất).</li>
+<li><b>Nhìn quanh</b>: hỗ quái (cái ẩn), tổng quái (phía bên kia), thác quái (mặt đối lập), quẻ đứng trước sau trong thứ tự.</li></ol>
+<p>Cuối cùng, viết một câu: <b>“Quẻ này dạy mình…”</b> vào ô ghi chú. Đó là thành quả thật của mỗi bài.</p>`,
+reflect:[],read:[DHTH+' – Tạm kết luận']},
+
+{id:'r3',part:'p3',review:true,title:'Ôn tập Phần 3: thực hành với quẻ Khuê',time:45,
+body:`<p>Mở bài <a href="#q38">Hỏa Trạch Khuê</a>, che bảng phân tích lại, rồi tự làm:</p>
+<ol><li>Gọi tên đủ sáu hào (Sơ Cửu, Cửu Nhị…).</li><li>Hào nào đắc trung? Hào nào đắc chánh?</li><li>Ba cặp ứng có ứng hay vô ứng?</li><li>Tính hỗ quái, thác quái, tổng quái.</li><li>Áp dụng 7 bước, viết một câu “Khuê dạy mình…”.</li></ol>
+<p>Sau đó mở bảng đối chiếu. Nếu đúng hết, bạn đã sẵn sàng cho 64 quẻ.</p>`,
+reflect:[],read:[]}
+];
+
+const HEXREV={p4:[{after:12,id:'r4a',title:'Ôn tập: quẻ 1 đến 12',body:`<p>Mười hai quẻ đầu là một câu chuyện: trời đất (Càn Khôn) sinh vạn vật, vạn vật khởi đầu khó khăn (Truân), non nớt cần dạy (Mông), cần nuôi dưỡng (Nhu), sinh tranh chấp (Tụng), phải tổ chức (Sư), phải gắn kết (Tỷ), tích nhỏ (Tiểu Súc), có lễ (Lý), rồi đến thông (Thái) và tắc (Bĩ).</p><ol><li>Kể lại câu chuyện ấy bằng lời của bạn.</li><li>Chọn ba Đại Tượng bạn muốn mang theo, chép vào ghi chú.</li><li>Thái và Bĩ là cặp gì (tổng hay thác)? Vì sao lại là cả hai?</li></ol>`},
+{after:30,id:'r4b',title:'Ôn tập Thượng kinh (quẻ 13 đến 30)',body:`<p>Thượng kinh khép lại bằng Khảm (hiểm) và Ly (sáng, bám): đi qua hiểm nguy để đến sáng suốt.</p><ol><li>Với mỗi cặp quẻ từ 13 đến 30, viết một dòng về sự đối lập hoặc nối tiếp giữa hai quẻ.</li><li>Bác và Phục dạy gì về suy tàn và hồi sinh?</li><li>Quẻ nào ở Thượng kinh chạm bạn nhất? Viết vì sao.</li></ol>`}],
+p5:[{after:46,id:'r5a',title:'Ôn tập: quẻ 31 đến 46',body:`<p>Hạ kinh mở đầu bằng Hàm (cảm ứng nam nữ) và Hằng (bền lâu): đạo người bắt đầu từ gia đình.</p><ol><li>Các cặp Tổn và Ích, Quải và Cấu, Tụy và Thăng dạy gì về được và mất, tụ và tiến?</li><li>Gia Nhân và Khuê: vì sao gia đình đứng cạnh chia lìa?</li><li>Chọn một quẻ áp dụng được ngay vào công việc cộng đồng của bạn.</li></ol>`},
+{after:64,id:'r5b',title:'Ôn tập Hạ kinh (quẻ 47 đến 64)',body:`<p>Kinh Dịch không kết bằng Ký Tế (đã xong) mà bằng <b>Vị Tế</b> (chưa xong): sự biến đổi không bao giờ dừng.</p><ol><li>Khốn, Tỉnh, Cách, Đỉnh là chuỗi bạn đã học kỹ: viết lại mạch nối của bốn quẻ.</li><li>Vì sao Vị Tế đứng cuối? Điều đó nói gì về chữ Dịch?</li><li>Trung Phu (lòng thành) có vai trò gì trong toàn bộ hệ thống?</li></ol>`}]};
+
+const L6=[
+{id:'z1',part:'p6',title:'Tự quái: 64 quẻ là một câu chuyện',time:60,
+body:`<p>Tự quái truyện giải thích vì sao quẻ này nối quẻ kia. Ví dụ: <i>“Có trời đất rồi sau vạn vật sinh ra… cho nên tiếp theo là Truân. Truân là đầy, là lúc vật mới sinh. Vật mới sinh ắt non nớt, cho nên tiếp theo là Mông.”</i></p>
+<p>Hãy đọc trọn Tự quái truyện, rồi dùng bảng 64 quẻ trong trang (mục Bản đồ) để kể lại câu chuyện bằng lời mình, mỗi quẻ một câu.</p>`,
+reflect:['Bạn thấy mạch chuyển nào bất ngờ nhất trong thứ tự 64 quẻ?'],read:['Tự quái truyện (Thập Dực)']},
+{id:'z2',part:'p6',title:'Đọc chọn lọc Hệ Từ truyện',time:60,
+body:`<p>Hệ Từ là “triết luận” của Kinh Dịch. Những đoạn nên đọc kỹ:</p>
+<ul><li>Thượng 1: “Thiên tôn địa ti, Càn Khôn định hĩ…” (trật tự trời đất).</li>
+<li>Thượng 5: “Nhất âm nhất dương chi vị đạo.”</li>
+<li>Thượng 11: “Dịch hữu Thái Cực…”</li>
+<li>Hạ 2: Thánh nhân xem tượng mà làm ra đồ dùng (nguồn gốc văn minh).</li>
+<li>Hạ 8: “Dịch chi vi thư dã, bất khả viễn… biến động bất cư, chu lưu lục hư.”</li></ul>
+<p>Mỗi đoạn, chép câu gốc và viết một câu diễn ý của riêng bạn.</p>`,
+reflect:['“Nhất âm nhất dương chi vị đạo”: câu này nối với bài Âm Dương ở Phần 1 thế nào?'],read:['Hệ Từ truyện thượng và hạ',DHTH+' – Chương III']},
+{id:'z3',part:'p6',title:'Tự đọc một quẻ trọn vẹn',time:60,
+body:`<p>Chọn một quẻ bạn chưa học kỹ (ví dụ Khiêm, Di, hay Trung Phu). Áp dụng đủ 7 bước của bài <a href="#c9">Phương pháp đọc một quẻ</a>, đọc đủ 6 hào từ trong sách <i>Ý nghĩa 64 quẻ 384 hào</i>, và viết một bài khoảng một trang.</p>
+<p>Ghi rõ đâu là lời kinh, đâu là suy nghĩ của bạn. Đây là bài “tốt nghiệp” của lộ trình.</p>`,
+reflect:[],read:['Ý nghĩa 64 quẻ 384 hào','Dịch Tự Bản Nghĩa']},
+{id:'z4',part:'p6',title:'Sổ tay Dịch cho đời sống',time:40,
+body:`<p>Gom lại những gì đã học thành một “sổ tay sống”:</p>
+<ol><li>Năm Đại Tượng bạn muốn sống theo.</li><li>Ba quẻ giúp bạn trong lúc khó khăn (gợi ý: Khốn, Kiển, Phục).</li><li>Ba quẻ nhắc bạn lúc thuận lợi (gợi ý: Thái, Phong, Ký Tế).</li><li>Một câu về Trung và Thời bạn tự rút ra.</li></ol>
+<p>Dùng nút “Sao chép ghi chú” ở cuối trang để gom tất cả ghi chú của bạn lại một chỗ.</p>`,
+reflect:['Sau lộ trình này, Kinh Dịch với bạn là gì? So với câu bạn viết ở bài Ôn tập Phần 1.'],read:[]}
+];
+
+// trigram lines bottom→top (1 = dương)
+const TRI={
+C:{n:'Càn',h:'乾',l:[1,1,1],t:'Thiên',tv:'Trời',d:'Kiện (mạnh, không ngừng)',f:'Cha',s:'☰'},
+D:{n:'Đoài',h:'兌',l:[1,1,0],t:'Trạch',tv:'Đầm, hồ',d:'Duyệt (vui, hòa)',f:'Thiếu nữ',s:'☱'},
+L:{n:'Ly',h:'離',l:[1,0,1],t:'Hỏa',tv:'Lửa, mặt trời',d:'Lệ (bám, sáng)',f:'Trung nữ',s:'☲'},
+Z:{n:'Chấn',h:'震',l:[1,0,0],t:'Lôi',tv:'Sấm',d:'Động (khởi động)',f:'Trưởng nam',s:'☳'},
+T:{n:'Tốn',h:'巽',l:[0,1,1],t:'Phong',tv:'Gió, cây',d:'Nhập (thấm vào, thuận)',f:'Trưởng nữ',s:'☴'},
+H:{n:'Khảm',h:'坎',l:[0,1,0],t:'Thủy',tv:'Nước',d:'Hãm (hiểm, sa vào)',f:'Trung nam',s:'☵'},
+N:{n:'Cấn',h:'艮',l:[0,0,1],t:'Sơn',tv:'Núi',d:'Chỉ (dừng lại)',f:'Thiếu nam',s:'☶'},
+K:{n:'Khôn',h:'坤',l:[0,0,0],t:'Địa',tv:'Đất',d:'Thuận (nhu thuận, bao dung)',f:'Mẹ',s:'☷'}
+};
+const LEARNED=[1,11,12,23,24,38,47,48,49,50,53,58,63];
+// [số, tên, chữ Hán, ngoại quái, nội quái, Đại Tượng, dịch ý, ý chính, suy ngẫm]
+const HEX=[
+[1,'Càn','乾','C','C','Thiên hành kiện, quân tử dĩ tự cường bất tức.','Trời vận hành mạnh mẽ; người quân tử noi theo mà tự mình gắng sức không ngừng.','Sức sáng tạo thuần dương. Sáu hào là sáu chặng của rồng: ẩn, hiện, gắng, nhảy, bay, quá cao. Bài học lớn: mạnh mà biết lúc, “kháng long hữu hối”.','Bạn đang ở chặng rồng nào: tiềm long (chuẩn bị) hay phi long (phát huy)?'],
+[2,'Khôn','坤','K','K','Địa thế khôn, quân tử dĩ hậu đức tải vật.','Thế đất thuận hòa; người quân tử lấy đức dày mà chở muôn vật.','Đức nhu thuận, bao dung, nuôi dưỡng. Khôn không đi trước mà theo sau và hoàn thành. Hào đầu dạy thấy sương biết băng sắp đến: nhìn mầm mà biết việc.','Ở đâu trong đời, việc “đi sau, nâng đỡ” lại là sức mạnh?'],
+[3,'Truân','屯','H','Z','Vân lôi, Truân; quân tử dĩ kinh luân.','Mây và sấm (chưa thành mưa) là Truân; người quân tử nhân đó mà sắp đặt, gỡ rối việc lớn.','Khó khăn của buổi đầu, như mầm cây đội đất. Không nên vội tiến một mình, nên tìm người giúp (lợi kiến hầu).','Việc mới nào của bạn đang ở thời Truân? Ai có thể là người đồng hành?'],
+[4,'Mông','蒙','N','H','Sơn hạ xuất tuyền, Mông; quân tử dĩ quả hạnh dục đức.','Dưới núi có suối chảy ra là Mông; người quân tử quả quyết trong hành động để nuôi đức.','Thời non nớt, cần được dạy. “Không phải ta tìm trò nhỏ, mà trò nhỏ tìm ta”: học phải từ lòng cầu học, thầy dạy phải đúng mực.','Bạn đang là người dạy hay người học trong việc gì? Lòng cầu học có đủ chưa?'],
+[5,'Nhu','需','H','C','Vân thượng ư thiên, Nhu; quân tử dĩ ẩm thực yến lạc.','Mây lên trên trời (mưa chưa xuống) là Nhu; người quân tử ăn uống, vui vẻ mà chờ.','Chờ đợi có lòng tin. Phía trước có hiểm (Khảm) mà bên trong mạnh (Càn): sức mạnh biết chờ thời, không liều.','Bạn có đang sốt ruột với điều gì cần thời gian? Chờ đợi “an nhiên” khác chờ đợi “thụ động” ở đâu?'],
+[6,'Tụng','訟','C','H','Thiên dữ thủy vi hành, Tụng; quân tử dĩ tác sự mưu thủy.','Trời và nước đi ngược chiều là Tụng; người quân tử làm việc thì lo tính ngay từ đầu.','Tranh tụng. Lời quẻ: giữa chừng dừng thì tốt, theo đến cùng thì xấu. Cách tránh tranh chấp tốt nhất là tính kỹ lúc khởi sự.','Một tranh chấp gần đây có thể tránh được nếu lúc đầu bạn làm rõ điều gì?'],
+[7,'Sư','師','K','H','Địa trung hữu thủy, Sư; quân tử dĩ dung dân súc chúng.','Trong đất có nước là Sư; người quân tử bao dung dân, nuôi dưỡng chúng.','Đạo dùng quân, rộng ra là tổ chức đông người. Cần chính nghĩa và người cầm đầu đứng đắn (trượng nhân). Sức mạnh nằm ở lòng dân.','Một nhóm bạn dẫn dắt đang được “nuôi” bằng gì: kỷ luật hay sự bao dung?'],
+[8,'Tỷ','比','H','K','Địa thượng hữu thủy, Tỷ; tiên vương dĩ kiến vạn quốc, thân chư hầu.','Trên đất có nước là Tỷ; tiên vương nhân đó lập muôn nước, thân với chư hầu.','Gần gũi, gắn kết. Một hào dương ở vị 5 làm trung tâm, năm hào âm quy về. Gắn kết phải thành thật và đúng lúc; đến muộn thì lỡ.','Bạn muốn gắn kết với ai, và điều gì khiến người ta muốn gắn với bạn?'],
+[9,'Tiểu Súc','小畜','T','C','Phong hành thiên thượng, Tiểu Súc; quân tử dĩ ý văn đức.','Gió đi trên trời là Tiểu Súc; người quân tử trau dồi văn đức.','Tích chứa nhỏ, ngăn giữ nhỏ. Mây dày mà chưa mưa: sức chưa đủ để làm việc lớn, nên bồi đắp từ những điều nhỏ và mềm mại.','Điều nhỏ nào bạn có thể tích góp mỗi ngày để chuẩn bị cho việc lớn?'],
+[10,'Lý','履','C','D','Thượng thiên hạ trạch, Lý; quân tử dĩ biện thượng hạ, định dân chí.','Trên trời dưới đầm là Lý; người quân tử phân rõ trên dưới, định chí của dân.','Lễ, cách bước đi. “Giẫm đuôi cọp mà cọp không cắn”: người yếu đi theo người mạnh mà vẫn an nhờ hòa nhã và biết phép tắc.','Khi làm việc với người có quyền lực hơn, sự mềm mỏng và đúng mực giúp bạn thế nào?'],
+[11,'Thái','泰','K','C','Thiên địa giao, Thái; hậu dĩ tài thành thiên địa chi đạo, phụ tướng thiên địa chi nghi, dĩ tả hữu dân.','Trời đất giao hòa là Thái; người cầm quyền điều tiết đạo trời đất, phụ giúp lẽ nên của trời đất để giúp dân.','Thông suốt, hanh thông: dương khí lên, âm khí xuống, hai bên gặp nhau. Nhưng hào 3 đã nhắc “không có bằng nào mà không nghiêng”: trong thịnh phải lo suy.','Trong lúc mọi việc suôn sẻ, bạn chuẩn bị gì cho lúc đổi chiều?'],
+[12,'Bĩ','否','C','K','Thiên địa bất giao, Bĩ; quân tử dĩ kiệm đức tị nạn, bất khả vinh dĩ lộc.','Trời đất không giao là Bĩ; người quân tử thu giữ đức để tránh nạn, không thể lấy lộc làm vinh.','Bế tắc, trên dưới không thông. Người quân tử không buông xuôi mà thu mình giữ đức. Hào 6: “trước bĩ sau vui”, bế tắc đến cùng thì thông.','Khi kênh giao tiếp bị tắc, bạn giữ gìn điều gì bên trong mình?'],
+[13,'Đồng Nhân','同人','C','L','Thiên dữ hỏa, Đồng Nhân; quân tử dĩ loại tộc biện vật.','Trời với lửa là Đồng Nhân; người quân tử phân loại các nhóm, phân biệt các vật.','Hòa đồng với người. Hòa đồng thật là “ở ngoài đồng nội” (rộng, công tâm), không phải bè phái “trong tông tộc”. Đồng mà vẫn biết phân biệt.','Sự đoàn kết của nhóm bạn đang rộng mở hay khép thành “phe”?'],
+[14,'Đại Hữu','大有','L','C','Hỏa tại thiên thượng, Đại Hữu; quân tử dĩ át ác dương thiện, thuận thiên hưu mệnh.','Lửa ở trên trời là Đại Hữu; người quân tử ngăn điều ác, nêu điều thiện, thuận theo mệnh tốt của trời.','Có lớn, giàu có. Một hào âm ở vị tôn được năm dương theo: người lãnh đạo khiêm nhu mà có được tất cả. Có nhiều thì phải biết dùng đúng và không kiêu.','Bạn đang “có” những nguồn lực gì? Bạn dùng chúng để nêu điều thiện ra sao?'],
+[15,'Khiêm','謙','K','N','Địa trung hữu sơn, Khiêm; quân tử dĩ biều đa ích quả, xứng vật bình thi.','Trong đất có núi là Khiêm; người quân tử bớt chỗ nhiều, thêm chỗ ít, cân nhắc mà phân phát cho công bằng.','Khiêm tốn, quẻ duy nhất mà sáu hào đều tốt hoặc không xấu. Núi cao mà ở dưới đất: có mà không tự cho là có.','Khiêm tốn khác tự ti ở điểm nào? Nghĩ về một người khiêm tốn mà bạn kính trọng.'],
+[16,'Dự','豫','Z','K','Lôi xuất địa phấn, Dự; tiên vương dĩ tác nhạc sùng đức, ân tiến chi Thượng Đế, dĩ phối tổ khảo.','Sấm ra khỏi đất vang dậy là Dự; tiên vương làm nhạc để tôn đức, dâng lên Thượng Đế, phối với tổ tiên.','Vui vẻ, hòa thuận và sự chuẩn bị trước. Vui theo lẽ thuận thì tốt; say mê vui mà quên mình thì hối.','Niềm vui nào nuôi dưỡng bạn, niềm vui nào làm bạn lơi lỏng?'],
+[17,'Tùy','隨','D','Z','Trạch trung hữu lôi, Tùy; quân tử dĩ hướng hối nhập yến tức.','Trong đầm có sấm là Tùy; người quân tử khi trời tối thì vào nghỉ ngơi.','Theo. Theo người, theo thời, theo lẽ phải. Muốn người theo mình, trước phải biết theo điều đúng. Biết nghỉ đúng lúc cũng là tùy thời.','Bạn đang theo điều gì vì đúng, điều gì chỉ vì quen?'],
+[18,'Cổ','蠱','N','T','Sơn hạ hữu phong, Cổ; quân tử dĩ chấn dân dục đức.','Dưới núi có gió là Cổ; người quân tử chấn hưng dân, nuôi đức.','Sửa việc đổ nát (cổ là đồ đựng sinh sâu). Các hào nói về sửa sai lầm của cha mẹ, tiền nhân: sửa mà không oán trách, “trước ba ngày, sau ba ngày” suy tính kỹ.','Có “di sản hỏng” nào trong tổ chức bạn cần sửa? Sửa thế nào để không phủ nhận người đi trước?'],
+[19,'Lâm','臨','K','D','Trạch thượng hữu địa, Lâm; quân tử dĩ giáo tư vô cùng, dung bảo dân vô cương.','Trên đầm có đất là Lâm; người quân tử dạy dỗ, lo nghĩ không cùng, bao dung giữ dân không bờ bến.','Đến gần, tiếp cận, dương khí đang lớn lên. Người trên đến với người dưới bằng sự cảm hóa, trí tuệ, đôn hậu. Nhắc: “đến tháng tám có hung”, thịnh rồi sẽ suy.','Cách bạn “đến gần” cộng đồng là đến để dạy, hay đến để hiểu?'],
+[20,'Quán','觀','T','K','Phong hành địa thượng, Quán; tiên vương dĩ tỉnh phương quan dân thiết giáo.','Gió đi trên đất là Quán; tiên vương đi xem xét các phương, xem dân mà đặt việc giáo hóa.','Quan sát và làm gương. Như lúc rửa tay trước lễ, lòng thành khiến người nhìn mà kính. Các hào đi từ cái nhìn trẻ con đến tự quán xét đời mình.','Bạn nhìn lại chính mình (quán ngã sinh) lần cuối khi nào?'],
+[21,'Phệ Hạp','噬嗑','L','Z','Lôi điện, Phệ Hạp; tiên vương dĩ minh phạt sắc pháp.','Sấm và chớp là Phệ Hạp; tiên vương làm rõ hình phạt, ban bố luật pháp.','Cắn hợp: có vật cản giữa hai hàm thì phải cắn vỡ mới khép miệng được. Bàn về xử lý vi phạm, cần sáng (Ly) và quyết (Chấn).','Một trở ngại cần được giải quyết dứt khoát mà bạn đang né tránh là gì?'],
+[22,'Bí','賁','N','L','Sơn hạ hữu hỏa, Bí; quân tử dĩ minh thứ chính, vô cảm chiết ngục.','Dưới núi có lửa là Bí; người quân tử làm sáng tỏ các việc chính sự, nhưng không dám (chỉ dựa vào trang sức mà) xử án.','Trang sức, vẻ đẹp bề ngoài. Văn vẻ có giá trị nhưng phụ thuộc chất. Hào cuối: “bạch bí”, trang sức bằng màu trắng, trở về mộc mạc.','Trong truyền thông của bạn, hình thức đang phục vụ nội dung hay che lấp nó?'],
+[23,'Bác','剝','N','K','Sơn phụ ư địa, Bác; thượng dĩ hậu hạ an trạch.','Núi bám vào đất là Bác; người ở trên làm dày cho người dưới để yên chỗ ở.','Bóc mòn: năm âm lấn lên, một dương còn lại ở đỉnh. Người quân tử thuận theo mà dừng, không cưỡng. Hào 6 là “quả lớn không bị ăn”, hạt giống cho Phục.','Khi một thứ đang mất dần, bạn giữ lại “hạt giống” nào?'],
+[24,'Phục','復','K','Z','Lôi tại địa trung, Phục; tiên vương dĩ chí nhật bế quan, thương lữ bất hành, hậu bất tỉnh phương.','Sấm ở trong đất là Phục; tiên vương ngày Đông chí đóng cửa ải, khách buôn không đi, vua không đi xem các phương.','Trở lại. Một dương sinh lại ở dưới cùng. “Xem Phục thấy được lòng trời đất.” Mầm mới cần được tĩnh dưỡng, chưa vội phô ra.','Điều tốt đẹp nào đang “trở lại” trong bạn? Bạn dưỡng nó thế nào?'],
+[25,'Vô Vọng','无妄','C','Z','Thiên hạ lôi hành, vật dữ Vô Vọng; tiên vương dĩ mậu đối thời dục vạn vật.','Dưới trời sấm đi, muôn vật đều không càn bậy; tiên vương nhân đó thuận thời mà nuôi dưỡng muôn vật.','Không càn vọng, chân thật tự nhiên. Làm theo lẽ thật, không mưu tính vụ lợi. Có khi gặp tai họa bất ngờ không do lỗi mình: giữ chính thì qua.','Bạn đang làm điều gì vì nó đúng, không vì kết quả?'],
+[26,'Đại Súc','大畜','N','C','Thiên tại sơn trung, Đại Súc; quân tử dĩ đa thức tiền ngôn vãng hạnh, dĩ súc kỳ đức.','Trời ở trong núi là Đại Súc; người quân tử học nhiều lời nói việc làm của người xưa để chứa đức mình.','Chứa lớn: chứa đức, chứa tài, và kiềm sức mạnh để dùng đúng lúc. Núi giữ được trời: tự chủ ở mức cao.','Bạn đang “tích” những gì để phục vụ lâu dài?'],
+[27,'Di','頤','N','Z','Sơn hạ hữu lôi, Di; quân tử dĩ thận ngôn ngữ, tiết ẩm thực.','Dưới núi có sấm là Di; người quân tử cẩn thận lời nói, tiết chế ăn uống.','Nuôi dưỡng (hình cái miệng). Xem ai nuôi mình và mình nuôi gì: nuôi thân và nuôi đức. Những gì đi vào và đi ra từ miệng đều cần chừng mực.','Bạn đang nuôi dưỡng tâm trí mình bằng những gì?'],
+[28,'Đại Quá','大過','D','T','Trạch diệt mộc, Đại Quá; quân tử dĩ độc lập bất cụ, độn thế vô muộn.','Đầm ngập cây là Đại Quá; người quân tử đứng một mình không sợ, lánh đời không buồn.','Quá lớn: cây xà nhà cong vì giữa nặng hai đầu yếu. Thời phi thường cần hành động phi thường, nhưng phải mềm mỏng và cẩn trọng.','Bạn có đang gánh quá tải? Đâu là “hai đầu yếu” cần gia cố?'],
+[29,'Khảm','坎','H','H','Thủy tiến chí, Tập Khảm; quân tử dĩ thường đức hạnh, tập giáo sự.','Nước chảy đến liên tiếp là Tập Khảm; người quân tử giữ đức hạnh bền thường, tập luyện việc giáo hóa.','Hiểm nối hiểm. Bài học của nước: chảy mãi không mất tính tin (hữu phu), giữ lòng thì hanh thông. Vượt hiểm bằng sự bền bỉ, không bằng liều lĩnh.','Như nước, bạn giữ “tín” của mình thế nào khi đi qua khó khăn?'],
+[30,'Ly','離','L','L','Minh lưỡng tác, Ly; đại nhân dĩ kế minh chiếu vu tứ phương.','Sáng hai lần dấy lên là Ly; bậc đại nhân nối tiếp ánh sáng mà chiếu khắp bốn phương.','Sáng và bám vào. Lửa phải bám vào vật mới sáng; người phải bám vào điều chính mới sáng suốt. “Nuôi bò cái thì tốt”: sáng mà nhu thuận.','Bạn đang “bám” vào điều gì để giữ mình sáng suốt?'],
+[31,'Hàm','咸','D','N','Sơn thượng hữu trạch, Hàm; quân tử dĩ hư thụ nhân.','Trên núi có đầm là Hàm; người quân tử để lòng trống mà tiếp nhận người.','Cảm ứng, như tình nam nữ. Cảm đi từ ngón chân lên đến miệng: cảm thật thì phải từ tâm, “hư tâm” mới cảm được người.','Bạn có đủ “trống” để thật sự lắng nghe một người khác?'],
+[32,'Hằng','恆','Z','T','Lôi phong, Hằng; quân tử dĩ lập bất dịch phương.','Sấm và gió là Hằng; người quân tử đứng vững, không đổi phương hướng.','Bền lâu. Bền không phải đứng yên mà là đổi cách mà giữ đạo, như bốn mùa luân chuyển mà bền mãi. Hào đầu: muốn bền mà đòi sâu ngay thì hỏng.','Cam kết dài hạn nào bạn đang giữ? Điều gì giúp nó bền?'],
+[33,'Độn','遯','C','N','Thiên hạ hữu sơn, Độn; quân tử dĩ viễn tiểu nhân, bất ác nhi nghiêm.','Dưới trời có núi là Độn; người quân tử xa tiểu nhân, không ghét bỏ mà nghiêm trang.','Lui ẩn đúng thời. Âm đang lớn, người quân tử lui để giữ đạo, không phải trốn chạy. Lui đẹp nhất là lui khi còn tự do (gia độn, phì độn).','Có nơi nào bạn nên rút lui một cách đàng hoàng?'],
+[34,'Đại Tráng','大壯','Z','C','Lôi tại thiên thượng, Đại Tráng; quân tử dĩ phi lễ phất lý.','Sấm ở trên trời là Đại Tráng; người quân tử không phải lễ thì không làm.','Mạnh lớn. Sức mạnh đang lên, càng phải giữ chính. Hình ảnh con dê đực húc rào mắc sừng: mạnh mà dùng sai thì tự kẹt.','Khi bạn đang có thế mạnh, giới hạn nào bạn tự đặt cho mình?'],
+[35,'Tấn','晉','L','K','Minh xuất địa thượng, Tấn; quân tử dĩ tự chiêu minh đức.','Ánh sáng ló lên trên mặt đất là Tấn; người quân tử tự làm sáng đức sáng của mình.','Tiến lên như mặt trời mọc. Tiến bằng sự sáng suốt và thuận hòa, được người trên trọng dụng. Tiến mà người chưa tin thì giữ lòng rộng rãi.','Sự tiến bộ của bạn đang dựa trên “minh đức” hay dựa trên thể hiện?'],
+[36,'Minh Di','明夷','K','L','Minh nhập địa trung, Minh Di; quân tử dĩ lỵ chúng, dụng hối nhi minh.','Ánh sáng vào trong đất là Minh Di; người quân tử đến với dân, dùng cái tối mà vẫn sáng.','Ánh sáng bị tổn thương. Trong thời tối, giữ sáng bên trong mà che bên ngoài, như Văn Vương, Cơ Tử. “Lợi gian trinh”: lợi ở giữ chính trong gian khó.','Khi môi trường không cho bạn tỏa sáng, bạn giữ ngọn lửa của mình ra sao?'],
+[37,'Gia Nhân','家人','T','L','Phong tự hỏa xuất, Gia Nhân; quân tử dĩ ngôn hữu vật nhi hạnh hữu hằng.','Gió từ lửa mà ra là Gia Nhân; người quân tử nói có thực chất, làm có bền bỉ.','Người trong nhà. Đạo gia đình là gốc của đạo xã hội. Mỗi người đúng vị (nam chính ở ngoài, nữ chính ở trong, theo cách nói cổ), lời nói có thật, việc làm có bền.','“Nói có vật, làm có hằng”: điều này đúng với bạn trong gia đình đến đâu?'],
+[38,'Khuê','睽','L','D','Thượng hỏa hạ trạch, Khuê; quân tử dĩ đồng nhi dị.','Trên lửa dưới đầm là Khuê; người quân tử giống mà vẫn khác.','Chia lìa, trái nhau: lửa bốc lên, nước chảy xuống; hai chị em ở chung mà chí khác. Nhưng trong khác có chỗ chung: “việc nhỏ thì tốt”. Hào 6 tan ngờ vực, “gặp mưa thì tốt”.','“Đồng nhi dị”: bạn có thể cộng tác với người khác biệt mà vẫn giữ mình không?'],
+[39,'Kiển','蹇','H','N','Sơn thượng hữu thủy, Kiển; quân tử dĩ phản thân tu đức.','Trên núi có nước là Kiển; người quân tử quay lại xét mình, sửa đức.','Gian nan, què chân. Trước mặt có hiểm, sau lưng là núi. Nên dừng lại, tìm người giúp (lợi kiến đại nhân) và quay về sửa mình.','Khi bị chặn đường, bạn thường đổ lỗi hay “phản thân”?'],
+[40,'Giải','解','Z','H','Lôi vũ tác, Giải; quân tử dĩ xá quá hựu tội.','Sấm mưa nổi lên là Giải; người quân tử tha lỗi, khoan tội.','Cởi gỡ, giải tỏa sau gian nan. Khi đã gỡ xong, nên mau trở về bình thường, không kéo dài. Biết tha thứ là cách giải tỏa trọn vẹn.','Có điều gì (hoặc ai) bạn cần tha thứ để mình được nhẹ?'],
+[41,'Tổn','損','N','D','Sơn hạ hữu trạch, Tổn; quân tử dĩ trừng phẫn trất dục.','Dưới núi có đầm là Tổn; người quân tử răn cơn giận, lấp lòng tham.','Bớt đi. Bớt dưới thêm trên, bớt cái thừa của mình. Bớt mà thành thật thì “hai bát cơm đạm bạc cũng đủ để tế”. Bớt đúng chỗ thì thành được.','Điều gì bạn cần bớt đi: một cơn giận, một ham muốn, hay một việc thừa?'],
+[42,'Ích','益','T','Z','Phong lôi, Ích; quân tử dĩ kiến thiện tắc thiên, hữu quá tắc cải.','Gió và sấm là Ích; người quân tử thấy điều thiện thì dời theo, có lỗi thì sửa.','Thêm lên. Bớt trên thêm dưới: người trên làm lợi cho dân là đạo Ích. Thêm ích thật sự cho mình là thấy thiện thì theo, có lỗi thì sửa.','Lần gần nhất bạn “thấy thiện thì theo” là khi nào?'],
+[43,'Quải','夬','D','C','Trạch thượng ư thiên, Quải; quân tử dĩ thi lộc cập hạ, cư đức tắc kỵ.','Đầm lên trên trời là Quải; người quân tử ban lộc đến người dưới, ngồi giữ đức mà tự hào thì kỵ.','Quyết đoán, dứt bỏ: năm dương quyết trừ một âm cuối. Quyết phải công khai, rõ ràng (dương vu vương đình), nhưng không dùng bạo lực, vẫn giữ cảnh giác.','Có điều gì bạn cần dứt khoát loại bỏ? Bạn có làm điều đó minh bạch không?'],
+[44,'Cấu','姤','C','T','Thiên hạ hữu phong, Cấu; hậu dĩ thi mệnh cáo tứ phương.','Dưới trời có gió là Cấu; người cầm quyền ban mệnh lệnh báo khắp bốn phương.','Gặp gỡ bất ngờ: một âm sinh dưới năm dương. Mầm âm nhỏ nhưng sẽ lớn, nên cẩn trọng từ đầu (“đừng cưới người con gái ấy”, theo hình ảnh cổ).','Mầm nhỏ nào hôm nay có thể lớn thành vấn đề nếu bạn không để ý?'],
+[45,'Tụy','萃','D','K','Trạch thượng ư địa, Tụy; quân tử dĩ trừ nhung khí, giới bất ngu.','Đầm ở trên đất là Tụy; người quân tử sửa sang khí giới, phòng điều bất ngờ.','Tụ họp. Người tụ lại quanh trung tâm có đức, có lễ, có lòng thành. Chỗ đông người thì phải phòng biến cố.','Điều gì làm cộng đồng của bạn tụ lại? Và điều gì có thể làm nó tan?'],
+[46,'Thăng','升','K','T','Địa trung sinh mộc, Thăng; quân tử dĩ thuận đức, tích tiểu dĩ cao đại.','Trong đất mọc cây là Thăng; người quân tử thuận đức, tích nhỏ để thành cao lớn.','Đi lên, như cây mọc từ đất: thuận, từ từ, không ngừng. Lên được nhờ khiêm và thuận, nhờ tích từng chút.','Sự lớn lên của bạn đang theo nhịp của cái cây hay của một cú nhảy?'],
+[47,'Khốn','困','D','H','Trạch vô thủy, Khốn; quân tử dĩ trí mệnh toại chí.','Đầm không có nước là Khốn; người quân tử dốc cả mạng sống để thành chí mình.','Khốn cùng. Lời nói không ai tin; chỉ còn giữ chí. Người quân tử trong khốn vẫn hanh thông trong lòng, vì cái khốn không lấy được chí của họ.','Trong lúc bế tắc nhất, điều gì của bạn không ai lấy đi được?'],
+[48,'Tỉnh','井','H','T','Mộc thượng hữu thủy, Tỉnh; quân tử dĩ lao dân khuyến tương.','Trên cây có nước là Tỉnh; người quân tử khích lệ dân, khuyên dân giúp nhau.','Cái giếng: làng có thể dời, giếng không dời; ai đến cũng được nuôi. Giếng cần được sửa, được múc thì mới có ích. Biểu tượng của nguồn lực chung và sự phục vụ bền.','Tổ chức của bạn có “cái giếng” nào: nguồn lực chung mà ai cũng uống được?'],
+[49,'Cách','革','D','L','Trạch trung hữu hỏa, Cách; quân tử dĩ trị lịch minh thời.','Trong đầm có lửa là Cách; người quân tử sửa lịch để rõ thời.','Đổi mới, cải cách. Đổi phải đúng thời (“ngày đã đến mới tin”), có lòng tin của người, và đổi thì phải hết hối. Từ cọp biến đến báo biến: đổi từ trên đến dưới.','Một thay đổi bạn muốn làm: đã đến “ngày” của nó chưa? Người khác đã tin chưa?'],
+[50,'Đỉnh','鼎','L','T','Mộc thượng hữu hỏa, Đỉnh; quân tử dĩ chính vị ngưng mệnh.','Trên cây có lửa là Đỉnh; người quân tử ngồi đúng vị để giữ mệnh.','Cái vạc: nấu chín để nuôi người hiền, biểu tượng của trật tự mới sau Cách. Cách là phá cũ, Đỉnh là dựng mới. Chân vạc gãy thì đổ: người không xứng vị thì hỏng việc.','Sau một thay đổi, bạn “dựng mới” thế nào để nó bền?'],
+[51,'Chấn','震','Z','Z','Tiến lôi, Chấn; quân tử dĩ khủng cụ tu tỉnh.','Sấm dồn dập là Chấn; người quân tử lo sợ mà sửa mình, xét mình.','Chấn động. Sấm đến làm người sợ, rồi cười nói vui vẻ. Sợ mà biết sửa mình thì không mất “muôi rượu tế”: giữ được điều cốt lõi.','Một cú sốc gần đây đã dạy bạn tự xét lại điều gì?'],
+[52,'Cấn','艮','N','N','Kiêm sơn, Cấn; quân tử dĩ tư bất xuất kỳ vị.','Hai núi chồng nhau là Cấn; người quân tử suy nghĩ không ra ngoài vị trí của mình.','Dừng lại. Dừng đúng lúc, đúng chỗ: “dừng ở lưng, không thấy thân mình”. Tĩnh lặng để tâm không bị vật kéo đi. Quẻ gần với thiền định.','Hôm nay bạn đã có lúc nào thật sự “dừng” chưa?'],
+[53,'Tiệm','漸','T','N','Sơn thượng hữu mộc, Tiệm; quân tử dĩ cư hiền đức thiện tục.','Trên núi có cây là Tiệm; người quân tử ở với đức hiền mà làm tốt phong tục.','Tiến dần. Chim hồng bay từng chặng từ bờ nước đến mây cao, như cô gái về nhà chồng đúng lễ. Tiến bền nhờ đúng thứ tự.','Bạn đang muốn “nhảy cóc” ở việc gì mà lẽ ra nên đi từng chặng?'],
+[54,'Quy Muội','歸妹','Z','D','Trạch thượng hữu lôi, Quy Muội; quân tử dĩ vĩnh chung tri tệ.','Trên đầm có sấm là Quy Muội; người quân tử nhìn đến cuối lâu dài mà biết chỗ hỏng.','Em gái về nhà chồng (làm thiếp), tiến không đúng lễ, động vì vui. Đối lập với Tiệm. Bài học: nhìn xa để thấy cái hỏng của việc khởi đầu sai.','Một quyết định vội vàng có thể dẫn đến hệ quả lâu dài nào?'],
+[55,'Phong','豐','Z','L','Lôi điện giai chí, Phong; quân tử dĩ chiết ngục trí hình.','Sấm chớp cùng đến là Phong; người quân tử xét đoán việc kiện, thi hành hình phạt.','Thịnh lớn, như mặt trời đứng bóng. “Đừng lo, nên như mặt trời giữa trưa”, nhưng mặt trời giữa trưa thì sẽ xế. Thịnh phải sáng suốt và biết lẽ đầy vơi.','Khi ở đỉnh cao, bạn nhắc mình điều gì?'],
+[56,'Lữ','旅','L','N','Sơn thượng hữu hỏa, Lữ; quân tử dĩ minh thận dụng hình nhi bất lưu ngục.','Trên núi có lửa là Lữ; người quân tử sáng suốt, cẩn thận dùng hình phạt và không giam giữ lâu.','Người lữ khách. Ở đất lạ, nên khiêm nhu, giữ chính, không kiêu. Lửa trên núi cháy rồi đi: không bám lâu một chỗ.','Khi bạn là “người ngoài” trong một cộng đồng, bạn nên cư xử thế nào?'],
+[57,'Tốn','巽','T','T','Tùy phong, Tốn; quân tử dĩ thân mệnh hành sự.','Gió nối nhau là Tốn; người quân tử nhắc lại mệnh lệnh mà làm việc.','Thuận, thấm vào như gió. Ảnh hưởng mềm mà sâu, nhắc đi nhắc lại. Thuận mà không mất chính; quá khúm núm (tốn tại sàng hạ) thì xấu.','Ảnh hưởng của bạn tới người khác thấm như gió hay đập như sấm?'],
+[58,'Đoài','兌','D','D','Lệ trạch, Đoài; quân tử dĩ bằng hữu giảng tập.','Hai đầm liền nhau là Đoài; người quân tử cùng bạn bè giảng học, luyện tập.','Vui hòa. Vui thật đến từ bên trong cứng (hào dương ở giữa) và ngoài mềm. Vui với bạn cùng học là niềm vui bền; vui do nịnh hót (lai đoài) thì xấu.','Niềm vui “bằng hữu giảng tập” có trong đời bạn chưa? Bạn muốn học Dịch cùng ai?'],
+[59,'Hoán','渙','T','H','Phong hành thủy thượng, Hoán; tiên vương dĩ hưởng vu Đế, lập miếu.','Gió đi trên nước là Hoán; tiên vương tế Thượng Đế, lập miếu.','Tan rã, và làm tan đi. Tan cái tư riêng, cái bè nhóm, để tụ về điều chung lớn hơn (lập miếu). Gió làm băng tan, nước lưu thông.','Có điều gì cứng nhắc trong nhóm bạn cần được “làm tan” đi?'],
+[60,'Tiết','節','H','D','Trạch thượng hữu thủy, Tiết; quân tử dĩ chế số độ, nghị đức hạnh.','Trên đầm có nước là Tiết; người quân tử đặt ra số đo, mực thước, bàn về đức hạnh.','Tiết chế, giới hạn. Đầm chứa nước có mức. Tiết vừa phải thì hanh; “khổ tiết” (tiết chế đến khổ) thì không bền.','Giới hạn nào giúp bạn sống tốt hơn? Giới hạn nào đã thành khổ?'],
+[61,'Trung Phu','中孚','T','D','Trạch thượng hữu phong, Trung Phu; quân tử dĩ nghị ngục hoãn tử.','Trên đầm có gió là Trung Phu; người quân tử xét việc kiện, hoãn án chết.','Lòng thành ở trong. Giữa quẻ rỗng (hai âm), hai bên đầy: tâm trống mà thành. Lòng thành cảm được cả “heo cá”. Hạc kêu trong bóng râm, con đáp lại.','Lòng thành của bạn được người khác cảm thấy qua điều gì?'],
+[62,'Tiểu Quá','小過','Z','N','Sơn thượng hữu lôi, Tiểu Quá; quân tử dĩ hạnh quá hồ cung, tang quá hồ ai, dụng quá hồ kiệm.','Trên núi có sấm là Tiểu Quá; người quân tử làm việc thì hơi quá về cung kính, việc tang hơi quá về thương xót, chi dùng hơi quá về tiết kiệm.','Hơi quá trong việc nhỏ. Hình chim bay: không nên bay cao, nên xuống thấp. Lúc này làm việc nhỏ được, không làm việc lớn.','Ở đâu, việc “hơi quá về khiêm, về tiết kiệm” lại là đúng mực?'],
+[63,'Ký Tế','既濟','H','L','Thủy tại hỏa thượng, Ký Tế; quân tử dĩ tư hoạn nhi dự phòng chi.','Nước ở trên lửa là Ký Tế; người quân tử nghĩ đến hoạn nạn mà phòng trước.','Đã xong, đã qua sông. Sáu hào đều đắc vị, mọi thứ ngay ngắn. Nhưng “đầu tốt, cuối loạn”: hoàn hảo là lúc dễ suy nhất.','Việc vừa hoàn thành của bạn: điều gì cần được phòng trước để không “cuối loạn”?'],
+[64,'Vị Tế','未濟','L','H','Hỏa tại thủy thượng, Vị Tế; quân tử dĩ thận biện vật cư phương.','Lửa ở trên nước là Vị Tế; người quân tử thận trọng phân biệt các vật, để mỗi thứ ở đúng chỗ.','Chưa xong, chưa qua sông. Sáu hào đều thất vị nhưng đều có ứng: chưa đúng chỗ mà có tiềm năng. Kinh Dịch kết bằng “chưa xong”: biến đổi không ngừng.','Việc gì còn dở dang của bạn thật ra đang chứa nhiều khả năng?']
+];
+
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const HAO_POS=['Sơ','Nhị','Tam','Tứ','Ngũ','Thượng'];
+
+/* ---------- build lesson list ---------- */
+const hexLines=h=>[...TRI[h[4]].l,...TRI[h[3]].l];
+const findHex=lines=>HEX.find(h=>hexLines(h).join('')===lines.join(''));
+const triOf=l=>Object.keys(TRI).find(k=>TRI[k].l.join('')===l.join(''));
+const fullName=h=>h[3]===h[4]?'Thuần '+h[1]:TRI[h[3]].t+' '+TRI[h[4]].t+' '+h[1];
+const LESSONS=[...L0];
+for(const p of ['p4','p5']){
+  const rng=p==='p4'?[1,30]:[31,64];
+  for(const h of HEX.filter(h=>h[0]>=rng[0]&&h[0]<=rng[1])){
+    LESSONS.push({id:'q'+h[0],part:p,hex:h,title:'Quẻ '+h[0]+'. '+fullName(h),time:45,learned:LEARNED.includes(h[0])});
+    const r=HEXREV[p].find(r=>r.after===h[0]);
+    if(r)LESSONS.push({id:r.id,part:p,review:true,title:r.title,time:40,body:r.body,reflect:[],read:[]});
+  }
+}
+LESSONS.push(...L6);
+const byId=Object.fromEntries(LESSONS.map((l,i)=>[l.id,{...l,i}]));
+
+/* ---------- state & storage ---------- */
+let S={};            // id -> {done,star,note,doneAt}
+let db=null,uid=null,mode='local';
+const OFF=location.protocol==='file:';
+const LK='kd-nghia-ly-v1';
+try{S=JSON.parse(localStorage.getItem(LK)||'{}')||{}}catch(e){S={}}
+const saveLocal=()=>{try{localStorage.setItem(LK,JSON.stringify(S))}catch(e){}};
+const pend={};let timers={};
+function put(id,patch){
+  S[id]={...(S[id]||{}),...patch};saveLocal();
+  clearTimeout(timers[id]);
+  timers[id]=setTimeout(()=>push(id),patch.note!==undefined?700:50);
+  refreshProgress();
+}
+async function push(id){
+  if(!db||!uid){status();return}
+  if(pend[id]){pend[id]=2;return}
+  pend[id]=1;status('Đang lưu…');
+  try{await db.doc('data/users/'+uid+'/'+id).set({...S[id],t:Date.now()});status()}
+  catch(e){status('Chưa lưu được lên tài khoản, đã giữ tạm trên trình duyệt này')}
+  const again=pend[id]===2;pend[id]=0;if(again)push(id);
+}
+function status(msg){
+  const el=$('#save');if(!el)return;
+  el.textContent=msg||(mode==='db'?'Tiến độ được lưu vào tài khoản của bạn':OFF?'Đã lưu trên trình duyệt của máy này. Nhớ sao lưu định kỳ ở mục Sao lưu.':'Đang lưu tạm trên trình duyệt này');
+}
+async function connect(){
+  try{
+    const c=window.claude;if(!c||!c.use)return;
+    const [d,u]=await Promise.all([c.use('db'),c.use('user')]);
+    if(!d||!u)return;
+    const id=await u.id();if(!id)return;
+    const to=setTimeout(()=>status('Chưa kết nối được tài khoản, đang lưu tạm trên trình duyệt'),10000);
+    const snap=await d.collection('data/users/'+id).get();
+    clearTimeout(to);
+    db=d;uid=id;mode='db';
+    const remote={};for(const doc of snap.docs){const v=doc.data();remote[doc.id]={done:!!v.done,star:!!v.star,note:v.note||'',doneAt:v.doneAt||''}}
+    // keep local-only items (made before connecting) and upload them once
+    const localOnly=Object.keys(S).filter(k=>!remote[k]&&(S[k].done||S[k].star||S[k].note));
+    S={...remote};for(const k of localOnly){S[k]=JSON.parse(localStorage.getItem(LK)||'{}')[k]}
+    saveLocal();
+    for(const k of localOnly)push(k);
+    status();renderAll();
+  }catch(e){status()}
+}
+
+/* ---------- drawing ---------- */
+function hexSVG(lines,w=120,opts={}){
+  const h=w*1.0,gap=h/6,th=gap*.58,half=w*.44;
+  let s=`<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" role="img" aria-label="${opts.label||'quẻ'}">`;
+  lines.forEach((v,i)=>{
+    const y=h-(i+1)*gap+(gap-th)/2,cls=i<3?'lo':'up';
+    s+=v?`<rect class="${cls}" x="0" y="${y}" width="${w}" height="${th}" rx="1.5"/>`
+        :`<rect class="${cls}" x="0" y="${y}" width="${half}" height="${th}" rx="1.5"/><rect class="${cls}" x="${w-half}" y="${y}" width="${half}" height="${th}" rx="1.5"/>`;
+  });
+  return s+'</svg>';
+}
+function triSVG(l,w=44){
+  const h=w*.8,gap=h/3,th=gap*.55,half=w*.42;let s=`<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" aria-hidden="true">`;
+  l.forEach((v,i)=>{const y=h-(i+1)*gap+(gap-th)/2;s+=v?`<rect x="0" y="${y}" width="${w}" height="${th}"/>`:`<rect x="0" y="${y}" width="${half}" height="${th}"/><rect x="${w-half}" y="${y}" width="${half}" height="${th}"/>`});
+  return s+'</svg>';
+}
+function ring(){
+  // Tiên thiên, Nam ở trên; hào 1 gần tâm nhất
+  const order=[['C',0],['T',45],['H',90],['N',135],['K',180],['Z',225],['L',270],['D',315]];
+  const R=158,c=200;let s=`<svg viewBox="0 0 400 400" class="ring" role="img" aria-label="Tiên thiên bát quái">`;
+  s+=`<circle cx="${c}" cy="${c}" r="188" class="rg"/>`;
+  for(const [k,a] of order){
+    const t=TRI[k];
+    s+=`<g transform="rotate(${a} ${c} ${c})">`;
+    t.l.forEach((v,i)=>{const y=c-100-i*16,W=66;
+      s+=v?`<rect x="${c-W/2}" y="${y}" width="${W}" height="9"/>`:`<rect x="${c-W/2}" y="${y}" width="28" height="9"/><rect x="${c+W/2-28}" y="${y}" width="28" height="9"/>`});
+    s+=`<text x="${c}" y="${c-R+5}" text-anchor="middle" dominant-baseline="middle" transform="rotate(${-a} ${c} ${c-R})">${t.n}</text></g>`;
+  }
+  // thái cực
+  s+=`<g transform="translate(${c} ${c})"><circle r="56" class="yang"/><path class="yin" d="M0-56A56 56 0 0 1 0 56A28 28 0 0 1 0 0A28 28 0 0 0 0-56Z"/><circle cy="-28" r="8" class="yin"/><circle cy="28" r="8" class="yang"/></g>`;
+  return s+'</svg>';
+}
+
+/* ---------- progress ---------- */
+const isDone=id=>!!(S[id]&&S[id].done);
+function nextLesson(){return LESSONS.find(l=>!isDone(l.id))}
+function refreshProgress(){
+  const n=LESSONS.filter(l=>isDone(l.id)).length,tot=LESSONS.length,pct=Math.round(n/tot*100);
+  $('#pDone').textContent=n;$('#pTot').textContent=tot;$('#pPct').textContent=pct+'%';
+  $('#pBar').style.width=pct+'%';
+  const hx=HEX.filter(h=>isDone('q'+h[0])).length;$('#pHex').textContent=hx;
+  const nx=nextLesson();
+  $('#nextBtn').textContent=nx?'Học tiếp: '+nx.title:'Bạn đã hoàn thành lộ trình';
+  $('#nextBtn').dataset.id=nx?nx.id:'';
+  for(const p of PARTS){
+    const ls=LESSONS.filter(l=>l.part===p.id),d=ls.filter(l=>isDone(l.id)).length;
+    const el=document.getElementById('pc-'+p.id);if(el)el.textContent=d+'/'+ls.length;
+    const b=document.getElementById('pb-'+p.id);if(b)b.style.width=(d/ls.length*100)+'%';
+  }
+  for(const l of LESSONS){const a=document.getElementById('nav-'+l.id);if(a){a.classList.toggle('done',isDone(l.id));a.classList.toggle('star',!!(S[l.id]&&S[l.id].star))}}
+  // streak-ish: done this week
+  const wk=Date.now()-7*864e5;const w=Object.values(S).filter(v=>v&&v.done&&v.doneAt&&Date.parse(v.doneAt)>wk).length;
+  $('#pWeek').textContent=w;
+}
+
+/* ---------- nav ---------- */
+let filter='all';
+function renderNav(){
+  const cur=(location.hash||'').slice(1);
+  $('#nav').innerHTML=PARTS.map(p=>{
+    const ls=LESSONS.filter(l=>l.part===p.id).filter(l=>filter==='all'||(filter==='todo'&&!isDone(l.id))||(filter==='star'&&S[l.id]&&S[l.id].star));
+    if(!ls.length)return'';
+    const open=ls.some(l=>l.id===cur)||(!cur&&nextLesson()&&nextLesson().part===p.id)||filter!=='all';
+    return `<details ${open?'open':''}><summary><span>${p.name}</span><small id="pc-${p.id}"></small><i class="mini"><b id="pb-${p.id}"></b></i></summary><ol>`+
+      ls.map(l=>`<li><a id="nav-${l.id}" href="#${l.id}" class="${l.id===cur?'cur':''} ${l.review?'rv':''}"><span class="tick" aria-hidden="true"></span><span class="lt">${esc(l.hex?l.hex[0]+'. '+fullName(l.hex):l.title)}</span>${l.learned?'<em title="Bạn đã từng học quẻ này">đã gặp</em>':''}</a></li>`).join('')+'</ol></details>';
+  }).join('')||'<p class="empty">Không có bài nào trong bộ lọc này.</p>';
+  refreshProgress();
+}
+
+/* ---------- lesson ---------- */
+function haoTable(lines){
+  const rows=lines.map((v,i)=>{
+    const pos=i+1,name=i===0?'Sơ '+(v?'Cửu':'Lục'):i===5?'Thượng '+(v?'Cửu':'Lục'):(v?'Cửu ':'Lục ')+HAO_POS[i];
+    const trung=pos===2||pos===5,chanh=(pos%2===1)===!!v;
+    const pair=i<3?i+3:i-3,ung=lines[pair]!==v;
+    return {pos,name,v,trung,chanh,ung,pair:pair+1};
+  }).reverse();
+  return `<table class="stack ht"><thead><tr><th>Hào</th><th>Tên gọi</th><th>Âm/Dương</th><th>Trung</th><th>Chánh</th><th>Ứng</th></tr></thead><tbody>`+
+    rows.map(r=>`<tr><td>${r.pos}</td><td><b>${r.name}</b></td><td>${r.v?'Dương':'Âm'}</td><td>${r.trung?'<span class="y">Đắc trung</span>':'Không'}</td><td>${r.chanh?'<span class="y">Đắc chánh</span>':'Bất chánh'}</td><td>${r.ung?'<span class="y">Có ứng</span> với hào '+r.pair:'Vô ứng với hào '+r.pair}</td></tr>`).join('')+'</tbody></table>';
+}
+function relHex(label,lines,note){
+  const h=findHex(lines);
+  return `<a class="rel" href="#q${h[0]}">${hexSVG(lines,46)}<span><small>${label}</small><b>${h[0]}. ${esc(fullName(h))}</b><small>${note}</small></span></a>`;
+}
+function renderLesson(id){
+  const l=byId[id];if(!l){renderHome();return}
+  const st=S[id]||{};
+  const part=PARTS.find(p=>p.id===l.part);
+  let html=`<p class="crumb">${part.name} · bài ${l.i+1}/${LESSONS.length} · khoảng ${l.time} phút</p>`;
+  if(l.hex){
+    const h=l.hex,lines=hexLines(h);
+    const ho=[lines[1],lines[2],lines[3],lines[2],lines[3],lines[4]];
+    const thac=lines.map(v=>v?0:1),tong=[...lines].reverse();
+    const up=TRI[h[3]],lo=TRI[h[4]];
+    html+=`<div class="hexhead">${hexSVG(lines,132,{label:fullName(h)})}<div><h2>${esc(fullName(h))} <span class="han">${h[2]}</span></h2>
+      <p class="sub">Quẻ số ${h[0]} · ngoại quái <b class="cu">${up.n} (${up.t}, ${up.d.split(' (')[0]})</b> · nội quái <b class="cl">${lo.n} (${lo.t}, ${lo.d.split(' (')[0]})</b></p>
+      ${l.learned?'<p class="badge">Bạn đã từng học quẻ này. Lần này hãy đọc lại theo 7 bước và đánh dấu.</p>':''}</div></div>
+      <section class="src"><h3>Đại Tượng <small>kinh văn, Tượng truyện</small></h3><blockquote>${esc(h[5])}</blockquote><p>${esc(h[6])}</p></section>
+      <section><h3>Ý chính của thời này <small>diễn giải tổng hợp</small></h3><p>${esc(h[7])}</p></section>
+      <section><h3>Bước 6: sáu hào <small>trang tự lập từ cấu trúc quẻ</small></h3>
+      <details class="reveal"><summary>Tự xét Trung, Chánh, Ứng trước, rồi bấm để đối chiếu</summary>${haoTable(lines)}</details>
+      <p class="hint">Hào từ đầy đủ: đọc trong sách <i>Ý nghĩa 64 quẻ 384 hào</i> hoặc <i>Dịch Tự Bản Nghĩa</i>. Với mỗi hào, viết một câu “ở vị trí này, người quân tử nên…”.</p></section>
+      <section><h3>Bước 7: nhìn quanh quẻ</h3><details class="reveal"><summary>Tự tính hỗ, thác, tổng trước, rồi bấm để đối chiếu</summary><div class="rels">
+      ${relHex('Hỗ quái (hào 2-3-4, 3-4-5)',ho,'cái ẩn bên trong')}${relHex('Thác quái (đổi hết âm dương)',thac,'mặt đối lập')}${relHex('Tổng quái (lật ngược)',tong,tong.join('')===lines.join('')?'lật lại vẫn là chính nó':'nhìn từ phía bên kia')}
+      </div></details>
+      <p class="hint">Quẻ đứng trước: ${h[0]>1?`<a href="#q${h[0]-1}">${esc(fullName(HEX[h[0]-2]))}</a>`:'không có'} · quẻ đứng sau: ${h[0]<64?`<a href="#q${h[0]+1}">${esc(fullName(HEX[h[0]]))}</a>`:'không có, Kinh Dịch kết ở đây'}.</p></section>
+      <section class="ask"><h3>Suy ngẫm</h3><p>${esc(h[8])}</p><p>Và câu kết của mọi bài quẻ: <b>“${esc(h[1])} dạy mình…”</b></p></section>`;
+  }else{
+    html+=`<h2>${esc(l.title)}</h2>${l.body}`;
+    if(l.reflect&&l.reflect.length)html+=`<section class="ask"><h3>Suy ngẫm</h3><ul>${l.reflect.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></section>`;
+    if(l.read&&l.read.length)html+=`<section><h3>Đọc thêm trong tủ sách của bạn</h3><ul class="read">${l.read.map(r=>`<li>${esc(r)}</li>`).join('')}</ul></section>`;
+  }
+  const prev=LESSONS[l.i-1],next=LESSONS[l.i+1];
+  html+=`<section class="track"><h3>Ghi chép của bạn</h3>
+    <label class="chk"><input type="checkbox" id="fDone" ${st.done?'checked':''}> <span>Đã học xong bài này</span>${st.done&&st.doneAt?`<small>ngày ${new Date(st.doneAt).toLocaleDateString('vi-VN')}</small>`:''}</label>
+    <label class="chk"><input type="checkbox" id="fStar" ${st.star?'checked':''}> <span>Đánh dấu cần ôn lại</span></label>
+    <textarea id="fNote" rows="6" placeholder="Điều mình rút ra, câu hỏi còn vướng, liên hệ với đời sống…"></textarea>
+    <p class="saved" id="save"></p></section>
+    <nav class="pn">${prev?`<a href="#${prev.id}">← ${esc(prev.title)}</a>`:'<span></span>'}${next?`<a href="#${next.id}" class="nx">${esc(next.title)} →</a>`:''}</nav>`;
+  $('#main').innerHTML=html;
+  $('#fNote').value=st.note||'';
+  if(l.trigrams)$('#trigramTable').innerHTML=triTable();
+  if(l.trigramQuiz)quiz();
+  $('#fDone').onchange=e=>{put(id,{done:e.target.checked,doneAt:e.target.checked?new Date().toISOString():''});};
+  $('#fStar').onchange=e=>put(id,{star:e.target.checked});
+  $('#fNote').oninput=e=>put(id,{note:e.target.value});
+  status();
+  document.querySelectorAll('#nav a.cur').forEach(a=>a.classList.remove('cur'));
+  const na=document.getElementById('nav-'+id);if(na){na.classList.add('cur');na.closest('details').open=true}
+}
+function triTable(){
+  const order=['C','D','L','Z','T','H','N','K'];
+  return `<table class="stack tt"><thead><tr><th>Hình</th><th>Tên</th><th>Tượng</th><th>Đức</th><th>Gia đình</th></tr></thead><tbody>`+
+   order.map(k=>{const t=TRI[k];return `<tr><td>${triSVG(t.l,40)}</td><td><b>${t.n}</b> <span class="han">${t.h}</span></td><td>${t.t} (${t.tv})</td><td>${t.d}</td><td>${t.f}</td></tr>`}).join('')+'</tbody></table>';
+}
+function quiz(){
+  const box=$('#tq');let streak=0,cur;
+  const keys=Object.keys(TRI);
+  function ask(){
+    cur=keys[Math.floor(Math.random()*8)];
+    box.innerHTML=`<div class="quiz"><div class="qf">${triSVG(TRI[cur].l,90)}</div><div class="qo">${keys.map(k=>`<button data-k="${k}">${TRI[k].n}</button>`).join('')}</div><p id="qr">Liên tiếp đúng: ${streak}/8</p></div>`;
+    box.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+      if(b.dataset.k===cur){streak++;b.classList.add('ok');setTimeout(ask,450)}else{streak=0;b.classList.add('no');$('#qr').textContent='Chưa đúng. Đây là '+TRI[cur].n+' ('+TRI[cur].t+'). Liên tiếp đúng: 0/8'}
+      if(streak>=8){$('#qr').textContent='Tuyệt vời, 8 trên 8! Bạn đã thuộc tám quẻ đơn.'}
+    });
+  }
+  ask();
+}
+
+/* ---------- map & notes ---------- */
+function renderMap(){
+  let html=`<h2>Bản đồ 64 quẻ</h2><p class="sub">Theo thứ tự Văn Vương. Ô đỏ là quẻ đã học xong, viền đậm là quẻ bạn từng gặp trước đây. Bấm vào một quẻ để mở bài.</p><div class="map">`;
+  html+=HEX.map(h=>`<a href="#q${h[0]}" class="${isDone('q'+h[0])?'done':''} ${LEARNED.includes(h[0])?'met':''}">${hexSVG(hexLines(h),40)}<span>${h[0]}. ${esc(h[1])}</span></a>`).join('');
+  html+='</div>';
+  $('#main').innerHTML=html;
+}
+function renderNotes(){
+  const items=LESSONS.filter(l=>S[l.id]&&S[l.id].note&&S[l.id].note.trim());
+  let html=`<h2>Sổ ghi chép</h2><p class="sub">Mọi ghi chú của bạn, theo thứ tự lộ trình.</p><p><button id="copyN" class="btn">Sao chép tất cả ghi chú</button> <span id="cpd"></span></p>`;
+  html+=items.length?items.map(l=>`<article class="note"><h3><a href="#${l.id}">${esc(l.title)}</a></h3><p></p></article>`).join(''):'<p class="empty">Chưa có ghi chú nào. Hãy viết vài dòng ở cuối mỗi bài học.</p>';
+  $('#main').innerHTML=html;
+  document.querySelectorAll('.note p').forEach((p,i)=>p.textContent=S[items[i].id].note);
+  $('#copyN').onclick=async()=>{
+    const t=items.map(l=>'## '+l.title+'\n'+S[l.id].note).join('\n\n');
+    try{await navigator.clipboard.writeText(t);$('#cpd').textContent='Đã sao chép.'}catch(e){$('#cpd').textContent='Trình duyệt không cho sao chép, hãy chọn văn bản bên dưới.'}
+  };
+}
+function exportData(){
+  const data={app:'hoc-kinh-dich-nghia-ly',version:1,exportedAt:new Date().toISOString(),progress:{}};
+  for(const k of Object.keys(S)){const v=S[k];if(v&&(v.done||v.star||(v.note||'').trim()))data.progress[k]={done:!!v.done,star:!!v.star,note:v.note||'',doneAt:v.doneAt||''}}
+  return JSON.stringify(data,null,1);
+}
+function renderBackup(){
+  const n=Object.keys(JSON.parse(exportData()).progress).length;
+  $('#main').innerHTML=`<h2>Sao lưu tiến độ</h2>
+  <p>Bạn đang có dữ liệu ở <b>${n}</b> bài (đã học, cần ôn hoặc ghi chú). ${OFF?'Đây là <b>bản offline</b>: dữ liệu nằm trong trình duyệt của máy này. Nếu xóa dữ liệu duyệt web hoặc đổi máy, dữ liệu sẽ mất, nên hãy tải file sao lưu mỗi tuần.':'Đây là bản online trên Claude. Hãy xuất dữ liệu ra để đưa sang bản offline hoặc cất giữ.'}</p>
+  <section><h3>1. Xuất dữ liệu</h3>
+  <p><button class="btn" id="bDl">Tải file sao lưu (.json)</button> <button class="btn sec" id="bCp">Sao chép dữ liệu</button> <span id="bMsg" class="hint"></span></p>
+  <p class="hint">Nếu nút tải không hoạt động (bản online trên Claude thường chặn tải file), hãy bấm “Sao chép dữ liệu”, mở Notepad, dán vào và lưu thành file, ví dụ <i>kinh-dich-sao-luu.json</i>.</p>
+  <textarea id="bOut" rows="6" readonly></textarea></section>
+  <section><h3>2. Nhập dữ liệu</h3>
+  <p>Chọn file sao lưu, hoặc dán nội dung sao lưu vào ô bên dưới rồi bấm Nhập. Dữ liệu nhập vào sẽ <b>thay thế</b> dữ liệu của những bài có trong file; các bài khác giữ nguyên.</p>
+  <p><input type="file" id="bFile" accept=".json,application/json,text/plain"></p>
+  <textarea id="bIn" rows="6" placeholder="Hoặc dán nội dung sao lưu vào đây"></textarea>
+  <p><button class="btn" id="bImp">Nhập dữ liệu</button> <span id="bRes" class="hint"></span></p></section>`;
+  $('#bOut').value=exportData();
+  $('#bDl').onclick=async()=>{
+    const fn='kinh-dich-sao-luu-'+new Date().toLocaleDateString('en-CA')+'.json';
+    if(!OFF&&window.claude&&window.claude.use){
+      try{const dl=await window.claude.use('downloads');if(dl){await dl.save({filename:fn,data:exportData()});$('#bMsg').textContent='Đã gửi file về máy (nếu trình duyệt hỏi, hãy bấm đồng ý).';return}}
+      catch(e){$('#bMsg').textContent='Không tải được, hãy dùng nút Sao chép.';return}
+    }
+    try{const b=new Blob([exportData()],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);
+      a.download=fn;document.body.appendChild(a);a.click();a.remove();
+      $('#bMsg').textContent='Nếu không thấy file tải về, hãy dùng nút Sao chép.'}catch(e){$('#bMsg').textContent='Không tải được, hãy dùng nút Sao chép.'}
+  };
+  $('#bCp').onclick=async()=>{try{await navigator.clipboard.writeText(exportData());$('#bMsg').textContent='Đã sao chép.'}catch(e){$('#bOut').select();$('#bMsg').textContent='Hãy chọn nội dung trong ô bên dưới và sao chép bằng Ctrl+C.'}};
+  $('#bFile').onchange=async e=>{const f=e.target.files[0];if(f)$('#bIn').value=await f.text()};
+  $('#bImp').onclick=()=>{
+    let d;try{d=JSON.parse($('#bIn').value)}catch(e){$('#bRes').textContent='Nội dung không đúng định dạng sao lưu.';return}
+    const p=d&&d.progress;if(!p||typeof p!=='object'){$('#bRes').textContent='Không tìm thấy dữ liệu tiến độ trong file này.';return}
+    let c=0;for(const k of Object.keys(p)){if(!byId[k])continue;const v=p[k]||{};
+      put(k,{done:!!v.done,star:!!v.star,note:typeof v.note==='string'?v.note:'',doneAt:typeof v.doneAt==='string'?v.doneAt:''});c++}
+    $('#bRes').textContent='Đã nhập dữ liệu của '+c+' bài.';renderNav();$('#bOut').value=exportData();
+  };
+}
+function renderHome(){
+  const nx=nextLesson();
+  $('#main').innerHTML=`<h2>Cách dùng lộ trình</h2>
+  <p>Lộ trình có <b>${LESSONS.length} bài</b> chia làm 6 phần, đi từ nền tảng đến 64 quẻ, theo dòng <b>Nghĩa lý</b>: học Dịch để hiểu đạo lý ứng xử, không để bói toán.</p>
+  <ol class="steps">${PARTS.map(p=>`<li><b>${p.name}</b><span>${p.goal}</span></li>`).join('')}</ol>
+  <p>Gợi ý nhịp học: <b>3 đến 4 bài mỗi tuần</b>, mỗi bài 40 đến 60 phút. Với nhịp đó, bạn đi hết lộ trình trong khoảng 6 đến 7 tháng. Các phần ôn tập là chỗ để dừng lại, đừng bỏ qua.</p>
+  <p>Mỗi bài có ô <b>đã học xong</b>, ô <b>cần ôn lại</b> và chỗ <b>ghi chép</b>. Các quẻ bạn từng học (Càn, Thái, Bĩ, Bác, Phục, Khuê, Khốn, Tỉnh, Cách, Đỉnh, Tiệm, Thuần Đoài, Ký Tế) được gắn nhãn “đã gặp” để bạn ôn nhanh.</p>
+  <p class="hint">Về nguồn: phần ghi “kinh văn” là lời trong Kinh Dịch và Thập Dực; phần ghi “diễn giải” là tổng hợp theo cách giảng Trình Di, Chu Hi và Dịch Học Tinh Hoa. Khi các sách khác nhau, bài học nói rõ.</p>
+  ${nx?`<p><a class="btn" href="#${nx.id}">Bắt đầu: ${esc(nx.title)}</a></p>`:''}`;
+}
+
+function route(){
+  const h=(location.hash||'').slice(1);
+  document.querySelectorAll('.tabs a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+(h||'')||(!h&&a.getAttribute('href')==='#')));
+  if(h==='ban-do')renderMap();else if(h==='sao-luu')renderBackup();else if(h==='ghi-chu')renderNotes();else if(byId[h])renderLesson(h);else renderHome();
+  if(h&&byId[h]){const m=$('#main');if(window.innerWidth<900)m.scrollIntoView({block:'start'})}
+  refreshProgress();
+}
+function renderAll(){renderNav();route()}
+
+$('#ringBox').innerHTML=ring();
+$('#nextBtn').onclick=()=>{const id=$('#nextBtn').dataset.id;if(id)location.hash=id};
+document.querySelectorAll('.flt button').forEach(b=>b.onclick=()=>{filter=b.dataset.f;document.querySelectorAll('.flt button').forEach(x=>x.classList.toggle('on',x===b));renderNav()});
+addEventListener('hashchange',route);
+renderAll();
+connect();
+}
+
+</script>
+</body>
+</html>
