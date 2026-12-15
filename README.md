@@ -1,4 +1,4 @@
-# 📖 Học Kinh Dịch theo Nghĩa lý
+# Học Kinh Dịch theo Nghĩa lý
 
 Trang web tự học Kinh Dịch theo **trường phái triết học (Nghĩa lý học)**, dành cho người mới bắt đầu. Trọng tâm là hiểu đạo lý ứng xử trong từng *thời*, không thiên về bói toán.
 
